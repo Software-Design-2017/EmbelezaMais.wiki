@@ -1,23 +1,23 @@
 <h1 align="center">Corta Mais</h1>
 
 ## **Reuniões**
-* **[16/08 - Inicial][16/08 - Inicial]**
+* [16/08 - Inicial][16/08 - Inicial]
 
 ## **Artefatos**
- * **[Termo de abertura][Termo Abertura]**
- * **[Documento de Visão][Documento de Visão]**
- * **[Documento de Arquitetura][Documento de Arquitetura]**
- * **[Documento de Metodologia][Documento de Metodologia]**
- * **[Plano de Gerenciamento de Configuração de _Software_][GCS]**
- * **[Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]**
- * **[Cronograma][Cronograma]**
+ * [Termo de abertura][Termo Abertura]
+ * [Documento de Visão][Documento de Visão]
+ * [Documento de Arquitetura][Documento de Arquitetura]
+ * [Documento de Metodologia][Documento de Metodologia]
+ * [Plano de Gerenciamento de Configuração de _Software_][GCS]
+ * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
+ * [Cronograma][Cronograma]
 
 
 ## **Sprints**
 
  ### **_Sprint 1_**
- * **[Planejamento][Sprint Planning 1]**
- * **[Resultados][Sprint Results 1]**
+ * [Planejamento][Sprint Planning 1]
+ * [Resultados][Sprint Results 1]
 
 [16/08 - Inicial]:https://
 [Termo Abertura]:https://
