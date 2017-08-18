@@ -26,9 +26,10 @@
 | _GitHub_ |   -  | Sistema de versionamento em nuvem | 
 | _Travis CI_ |  -   | Serviço de Integração Contínua conectado ao repositório | 
 | _Coveralls_ |  -   | Fornece relatórios relacionados a cobertura do código | 
-| _Heroku_ |  -   | Serviço de _deploy_. | 
+| _Heroku_ |  -   | Serviço de _deploy_ | 
 | _Drive_ |  -   | Compartilhamento de arquivos | 
 | _Atom_ |  1.11.2   | Editor de texto | 
+| _Flake 8_ |  3.4.1   | Ferramenta de análise estática de código| 
 | _ZenHub_ |  -   | Ferramenta para controle e distribuição de _issues_/histórias/épicos | 
 | _Hangouts_ |  -   | Comunicação por videoconferência | 
 | _Telegram_ |  -   | Comunicação via mensagens | 
