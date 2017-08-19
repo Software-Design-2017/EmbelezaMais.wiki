@@ -1,4 +1,4 @@
-<h1 align="center">Corta Mais</h1>
+<h1 align="center">Embeleza Mais</h1>
 
 ## **Reuniões**
 * [16/08 - Inicial][16/08 - Inicial]
