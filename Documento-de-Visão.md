@@ -128,9 +128,9 @@ BeautyDate.Disponível em &lt;https://beautydate.com.br&gt;. Acesso em: 19/08/20
 
   ### **5.2. Recursos do produto**
 
-* Filtrar Pesquisa: Este recurso possibilita que o cliente busque estabelecimentos por localização, serviços, horários de funcionamento, tipos de serviços, formas de pagamento, preço do serviço, nome do estabelecimento.
-* Agendar Serviços: Possibilita que o cliente agende um serviço caso o estabelecimento tenha essa funcionalidade e tenha horário vago.
-* Gerenciar Agendamento: Possibilita que o estabelecimento gerencie os horários de atendimento, os horários marcados com os clientes e cancelar os horários caso algum imprevisto aconteça.
-* Comentar dúvidas: Possibilita a postagem de dúvidas, por parte dos clientes, sobre o serviço oferecido pelos estabelecimentos na plataforma. O recurso proporciona uma maior interação entre os usuários, tanto os clientes quanto os donos de estabelecimento.
-* Visualizar promoções: Este recurso permite a visualização das promoções, por parte dos clientes, disponibilizadas pelos provedores de serviços cadastrados na plataforma .
-* Avaliar estabelecimento e serviços: Este recurso permite que os clientes consigam avaliar os serviços prestados, assim como a estrutura do estabelecimento, por meio de pontuações.
+* <p align = "justify">Filtrar Pesquisa: Este recurso possibilita que o cliente busque estabelecimentos por localização, serviços, horários de funcionamento, tipos de serviços, formas de pagamento, preço do serviço, nome do estabelecimento.</p>
+* <p align = "justify">Agendar Serviços: Possibilita que o cliente agende um serviço caso o estabelecimento tenha essa funcionalidade e tenha horário vago.</p>
+* <p align = "justify">Gerenciar Agendamento: Possibilita que o estabelecimento gerencie os horários de atendimento, os horários marcados com os clientes e cancelar os horários caso algum imprevisto aconteça.</p>
+* <p align = "justify">Comentar dúvidas: Possibilita a postagem de dúvidas, por parte dos clientes, sobre o serviço oferecido pelos estabelecimentos na plataforma. O recurso proporciona uma maior interação entre os usuários, tanto os clientes quanto os donos de estabelecimento.</p>
+* <p align = "justify">Visualizar promoções: Este recurso permite a visualização das promoções, por parte dos clientes, disponibilizadas pelos provedores de serviços cadastrados na plataforma .</p>
+* <p align = "justify">Avaliar estabelecimento e serviços: Este recurso permite que os clientes consigam avaliar os serviços prestados, assim como a estrutura do estabelecimento, por meio de pontuações.</p>
