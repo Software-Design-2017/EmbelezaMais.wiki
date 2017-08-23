@@ -32,21 +32,21 @@
 
   ### **1.1. Objetivos**
 
- O objetivo deste documento é auxiliar a equipe de desenvolvimento, provendo uma visão mais alinhada do escopo do produto para os desenvolvedores. Também é objetivo deste documento validar a ideia central do sistema com o cliente, assim como promover o entendimento do leitor, seja ele usuário ou investidor, acerca da ideia central da plataforma.
+<p align = "justify">O objetivo deste documento é auxiliar a equipe de desenvolvimento, provendo uma visão mais alinhada do escopo do produto para os desenvolvedores. Também é objetivo deste documento validar a ideia central do sistema com o cliente, assim como promover o entendimento do leitor, seja ele usuário ou investidor, acerca da ideia central da plataforma.</p>
 
   ### **1.2. Escopo**
 
-Existem diversos estabelecimentos de beleza, cada qual com sua respectiva vantagem econômico para cada tipo de cliente. Dessa forma, o EmbelezaMais possibilita a união eficiente entre o cliente e o tipo de estabelecimento que mais lhe agrada, permitindo ainda que o estabelecimento possa gerenciar seus serviços de acordo com os agendamentos feitos pelos próprios clientes interessados.
+<p align = "justify">Existem diversos estabelecimentos de beleza, cada qual com sua respectiva vantagem econômico para cada tipo de cliente. Dessa forma, o EmbelezaMais possibilita a união eficiente entre o cliente e o tipo de estabelecimento que mais lhe agrada, permitindo ainda que o estabelecimento possa gerenciar seus serviços de acordo com os agendamentos feitos pelos próprios clientes interessados.<p>
 
   ### **1.3. Visão Geral do Documento**
 
-Este documento contém detalhes a respeito das características do sistema a ser construído, esclarecendo os problemas que estimularam sua criação e as soluções a eles propostas.
+<p align = "justify">Este documento contém detalhes a respeito das características do sistema a ser construído, esclarecendo os problemas que estimularam sua criação e as soluções a eles propostas.</p>
 
-A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.
+<p align = "justify">A organização se dá da seguinte forma: inicialmente estão esclarecidas as razões que influenciaram o desenvolvimento da aplicação, assim como a descrição dos envolvidos. Posteriormente, são apresentados os recursos do produto e suas funcionalidades.</p>
 
   ### **1.4. Definições, acrônimos e abreviações**
 
-Estabelecimento de beleza: salões de beleza, barbearia, salão _unissex_ e afins.
+<p align = "justify">Estabelecimento de beleza: salões de beleza, barbearia, salão <i>unissex</i> e afins.</p>
 
   ### **1.5. Referências**
 
@@ -56,7 +56,7 @@ BeautyDate.Disponível em &lt;https://beautydate.com.br&gt;. Acesso em: 19/08/20
 
   ### **2.1. Oportunidade de Negócios**
 
-A busca por estabelecimentos de beleza que possam atender corretamente às exigências, seja de preço, serviço, qualidade ou horário, dos clientes é uma realidade atualmente, bem como a necessidade dos donos desses locais de expor seus serviços de forma eficiente e barata, já que estão localizados nos mais variados locais, o que pode dificultar a publicidade do estabelecimento. Dessa forma, o EmbelezaMais visa atuar nesse contexto como uma ponte que liga a procura e a demanda, evitando desperdício de tempo e recursos das duas partes.
+<p align = "justify">A busca por estabelecimentos de beleza que possam atender corretamente às exigências, seja de preço, serviço, qualidade ou horário, dos clientes é uma realidade atualmente, bem como a necessidade dos donos desses locais de expor seus serviços de forma eficiente e barata, já que estão localizados nos mais variados locais, o que pode dificultar a publicidade do estabelecimento. Dessa forma, o EmbelezaMais visa atuar nesse contexto como uma ponte que liga a procura e a demanda, evitando desperdício de tempo e recursos das duas partes.</p>
 
   ### **2.2. Descrição do problema**
 
@@ -96,13 +96,13 @@ A busca por estabelecimentos de beleza que possam atender corretamente às exig�
 
   ### **3.3. Ambiente do usuário**
 
-O _software_ deve ser acessado a partir de um dispositivo conectado a _internet,_ utilizando um navegador. A experiência do usuário deve ser similar em qualquer que seja o dispositivo, porém pode ser comprometida pela velocidade da _internet_.
+<p align = "justify">O <i>software</i> deve ser acessado a partir de um dispositivo conectado a <i>internet</i>, utilizando um navegador. A experiência do usuário deve ser similar em qualquer que seja o dispositivo, porém pode ser comprometida pela velocidade da <i>internet</i>.</p>
 
 ### **3.4. Alternativas e competição**
     
   #### **3.4.1. BeautyDate**
 
-É um site de serviço de agendamento online para estabelecimentos de beleza, onde os clientes escolhem os estabelecimentos e profissionais de sua preferência, definindo o dia e horário do agendamento.
+<p align = "justify"> É um site de serviço de agendamento online para estabelecimentos de beleza, onde os clientes escolhem os estabelecimentos e profissionais de sua preferência, definindo o dia e horário do agendamento.</p>
 
 # **4. Envolvidos**
 
@@ -123,7 +123,7 @@ O _software_ deve ser acessado a partir de um dispositivo conectado a _internet,
 
   ### **5.1. Perspectiva do produto**
 
-O sistema tem como objetivo proporcionar uma maneira simples e prática do usuário, que busca por algum serviço, pesquisar por serviços ou estabelecimentos relacionados a beleza, permitindo uma forma mais confortável de identificar e agendar serviços. Também tem como objetivo proporcionar aos estabelecimentos o gerenciamento de agendamentos de forma automatizada.
+<p align = "justify">O sistema tem como objetivo proporcionar uma maneira simples e prática do usuário, que busca por algum serviço, pesquisar por serviços ou estabelecimentos relacionados a beleza, permitindo uma forma mais confortável de identificar e agendar serviços. Também tem como objetivo proporcionar aos estabelecimentos o gerenciamento de agendamentos de forma automatizada.</p>
 
 
   ### **5.2. Recursos do produto**
