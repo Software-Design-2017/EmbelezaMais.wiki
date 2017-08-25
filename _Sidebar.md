@@ -18,7 +18,7 @@
  * [Planejamento][Sprint Planning 1]
  * [Resultados][Sprint Results 1]
 
-[16/08 - Inicial]:https://
+[16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [Termo Abertura]:https://
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
 [Documento de Arquitetura]:https://
