@@ -14,9 +14,9 @@ Este documento tem o propósito de explorar as metodologias, abordagens e proces
 
 # 2. Fundamentação
 
-### 2.1 Scrum
+## 2.1 Scrum
 
-#### 2.1.1 Definição
+### 2.1.1 Definição
 
 O Scrum é uma metodologia ágil para gestão e planejamento de projetos de software. Que busca entregar resultados de maneira mais rápida e com menor custo, focando em produtos e serviços que se alinhem a necessidade do cliente.
 
@@ -28,7 +28,7 @@ A fim de disseminar o conhecimento entre todos os membros da equipe, é feito um
 
 Ao final de um _Sprint_, a equipe apresenta as funcionalidades implementadas em uma _Sprint Review Meeting_. Finalmente, faz-se uma _Sprint Retrospective_ e a equipe parte para o planejamento do próximo Sprint. Assim reinicia-se o ciclo [2].
 
-#### 2.1.2 Recursos Incorporados
+### 2.1.2 Recursos Incorporados
 
 _Product Backlog;_
 
@@ -40,13 +40,13 @@ _Sprint Review Meeting;_
 
 _Sprint Retrospective;_
 
-#### 2.1.3 Justificativa
+### 2.1.3 Justificativa
 
  Como o Scrum é uma metodologia que oferece diversos benefícios, que são centrados na equipe de desenvolvimento do projeto, ou seja, maior comprometimento da equipe. Deste modo, ao usufruir desses benefícios, a equipe é capaz de produzir o que foi previsto e pode ir acompanhando os resultados diariamentes, além de todos os envolvidos conhecerem o que deve ser feito e todos contribuem. Outro benefício do Scrum é que pode-se utilizá-la em conjunto com outras metodologias, já que Scrum é apenas um &quot;conjunto de boas práticas&quot;.
 
-### 2.2 SAFe
+## 2.2 SAFe
 
-#### 2.2.1 Definição
+### 2.2.1 Definição
 
 O SAFe é um framework para à metodologia ágil, que visa auxiliar a implementação dessa metodologia em ambientes empresariais, possibilitando o desenvolvimento de grandes projetos e possuindo um processo de requisitos altamente transparente e bem definido.
 
@@ -64,15 +64,15 @@ Esse framework é baseado nos princípios ágeis e no Lean Software, possuindo o
 
  Pode-se dizer que a utilização de aspectos do XP, Kanban e Scrum no processo de desenvolvimento da equipe foi uma influência direta da utilização destes no próprio framework SAFe, enfatizando, com isso, mais um recurso adquirido.
 
-#### 2.2.3 Justificativa
+### 2.2.3 Justificativa
 
  A equipe de desenvolvimento já possui um nível elevado de afinidade com metodologias ágeis e com, principalmente, a utilização do Scrum. Tendo em vista, que o SAFe agrega de forma satisfatório o Scrum dentro do seu processo de desenvolvimento, a utilização desse framework como base para a criação do processo utilizado pela equipe deste projeto torna-se uma boa opção.
 
  A organização em níveis e o fluxo claro de requisitos faz com que o SAFe seja uma boa base para o processo que será utilizado neste projeto, já que, dada a importância dos requisitos do software, a rastreabilidade das funcionalidades e as entregas periódicas se tornam bem definidas e claramente documentadas no decorrer do desenvolvimento.
 
-### 2.3 eXtreme Programming (XP)
+## 2.3 eXtreme Programming (XP)
 
-#### 2.3.1 Definição
+### 2.3.1 Definição
 
 O eXtreme Programming é uma metodologia ágil que engloba um conjunto de boas práticas que tem o objetivo melhorar a qualidade do _software_. O XP engloba quatro valores fundamentais, são eles: simplicidade, comunicação, _feedback_, coragem e respeito.
 
@@ -110,7 +110,7 @@ As base do _eXtreme Programming_ é constituída por doze práticas, são elas:
 
 Nota-se que grande parte das práticas do XP tem como objetivo mais significativo a melhoria do exercício da programação, porém não se limita apenas a essas tarefas e engloba todo o processo do projeto.
 
-#### 2.3.2 Recursos Incorporados
+### 2.3.2 Recursos Incorporados
 
 **Integração Contínua (****Continuous Integration****)** - O código é integrado constantemente, isso evita que se gaste muito tempo corrigindo possíveis erros.
 
@@ -122,7 +122,7 @@ Nota-se que grande parte das práticas do XP tem como objetivo mais significativ
 
 **Testes** - qualquer funcionalidade será dada como concluída caso os testes deste código sejam feitos.
 
-#### 2.3.3 Justificativa
+### 2.3.3 Justificativa
 
  Como todos os integrantes devem ter conhecimento do _software_  a existência de transparência se faz necessária, além disso o _eXtreme programming_ traz consigo uma forma menos formal comunicação, prezando por mais diálogo do que documentação.
 
@@ -130,9 +130,9 @@ Nota-se que grande parte das práticas do XP tem como objetivo mais significativ
 
  O _eXtreme programming_ será adotado pelo fato de se entender que é preciso projetar apenas o que é necessário para a iteração, não necessitando de vasta documentação no início do projeto, essa documentação será feita de forma iterativa incremental.
 
-### 2.4 RUP
+## 2.4 RUP
 
-#### 2.4.1 Definição
+### 2.4.1 Definição
 
 O RUP (Rational Unified Process) é um processo de desenvolvimento criado originalmente pela Rational Software Corporation® no começo dos anos 80 pela necessidade de uma metodologia para gerenciamento de grandes projetos de software. Em 2003 a IBM adquiriu a Rational Software, e vem dando continuidade até hoje nas suas metodologias de desenvolvimento com o objetivo de aumentar a produtividade da equipe no processo de desenvolvimento.
 
@@ -153,7 +153,7 @@ Além disto, o RUP é composto de 4 fases e 9 disciplinas, e estas fases são co
 - Construção: Foco no desenvolvimento do projeto
 - Transição: Foco na implantação do projeto
 
-#### 2.4.2 Recursos Incorporados
+### 2.4.2 Recursos Incorporados
 
  Documento de Visão
 
@@ -161,15 +161,15 @@ Além disto, o RUP é composto de 4 fases e 9 disciplinas, e estas fases são co
 
  Plano de gerenciamento de configuração de software
 
-#### 2.4.3 Justificativa
+### 2.4.3 Justificativa
 
 Como o RUP capta algumas das melhores práticas do desenvolvimento de software através de seus artefatos, pode-se escolher alguns destes artefatos para se obter essas práticas de uma maneira satisfatória. As práticas Gerenciar os Requisitos, Modelar o software visualmente e Controlar as mudanças do software, nos provém respectivamente: uma documentação dos requisitos do cliente, mantendo um acompanhamento das mudanças desses requisitos, utilização de UML para apresentar as visões estáticas e dinâmica do software e gerenciar as mudanças do software, usando um gerenciamento de mudanças, procedimentos e ferramentas de gerenciamento de configuração.
 
 Podemos alcançar essas práticas de maneira satisfatória através de alguns artefatos como o documento de visão, documento de arquitetura e plano de gerenciamento de configuração de software.
 
-### 2.5 Kanban
+## 2.5 Kanban
 
-#### 2.5.1 Definição
+### 2.5.1 Definição
 
 O kanban é um processo desenvolvido pela Toyota na década de 1940 que utiliza de cartões que trazem informações mais visuais sobre o andamento do projeto. Ele cria uma imagem do trabalho, o qual possui campos que são preenchidos por apenas uma tarefa. Normalmente, essas tarefas podem ter três estados: To Do, Doing e Done, mas nada impede que se criem outros.
 
@@ -177,11 +177,11 @@ De acordo com David J. Anderson, ele traz seis práticas fundamentais, que são 
 
 Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada no mercado de software, especialmente por equipes ágeis. Porém, a principal diferença entre o kanban no chão das fábricas e do contexto de software é que esse não necessita de mudanças físicas no processo e nem de adição de materiais substanciais, pois necessita apenas de um quadro e cartões, que podem ser virtuais.
 
-#### 2.5.2 Recursos Incorporados
+### 2.5.2 Recursos Incorporados
 
  Será utilizado o quadro do kanban e seus cartões com as tarefas, o qual o próprio GitHub fornece essa ferramenta, onde essas tarefas serão organizadas como as _User Stories._ As práticas fundamentais do kanban também serão utilizadas.
 
-#### 2.5.3 Justificativa
+### 2.5.3 Justificativa
 
  Por trazer essa abordagem bastante visual, o kanban ajuda a equipe a ter uma visão mais clara sobre o andamento do projeto, além de facilitar a escolha de tarefas a serem priorizadas. O kanban se relaciona completamente com a integração contínua, pois ambas se concentram nas entregas _just-in-time_ de valor_,_ ou seja, ele torna mais fácil a otimização do fluxo de trabalho, o que gera mais valor ao produto.
 
