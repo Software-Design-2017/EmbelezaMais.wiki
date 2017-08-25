@@ -74,7 +74,7 @@ Esse framework é baseado nos princípios ágeis e no Lean Software, possuindo o
 
 ### 2.3.1 Definição
 
-O eXtreme Programming é uma metodologia ágil que engloba um conjunto de boas práticas que tem o objetivo melhorar a qualidade do _software_. O XP engloba quatro valores fundamentais, são eles: simplicidade, comunicação, _feedback_, coragem e respeito.
+O eXtreme Programming é uma metodologia ágil que engloba um conjunto de boas práticas que tem o objetivo melhorar a qualidade do _software_. O XP engloba quatro valores fundamentais, são eles: simplicidade, comunicação, _feedback_ e coragem.
 
 **Simplicidade** : determina que o que deve ser feito é o mais simples possível, complexidade pode ser responsável pelo aumento de custos, riscos e tempo gerando prejuízos ao projeto.
 
