@@ -191,24 +191,24 @@ Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada
 
 # 4. Referências
 
-[1] - [https://www.scrumalliance.org/why-scrum](https://www.scrumalliance.org/why-scrum)
+[1] - Learn About Scrum. Disponível em [https://www.scrumalliance.org/why-scrum](https://www.scrumalliance.org/why-scrum). Acesso em 22 de agosto de 2017 às 20:10.
 
-[2] - [http://www.desenvolvimentoagil.com.br/scrum/](http://www.desenvolvimentoagil.com.br/scrum/)
+[2] - Scrum. Disponível em [http://www.desenvolvimentoagil.com.br/scrum/](http://www.desenvolvimentoagil.com.br/scrum/). Acesso em 23 de agosto de 2017 às 20:30.
 
-[3] - [https://www.culturaagil.com.br/como-funciona-o-scrum/](https://www.culturaagil.com.br/como-funciona-o-scrum/)
+[3] - Scrum. Disponível em [https://www.culturaagil.com.br/como-funciona-o-scrum/](https://www.culturaagil.com.br/como-funciona-o-scrum/). Acesso em 23 de agosto de 2017 às 20:30.
 
 [4] Kruchten, Phillippe. (2003), Introdução ao RUP: Rational Unified Process, Primeira Edição, Ciência Moderna.
 
-[5] [https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en](https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en)
+[5] User Stories. Disponível em [https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en](https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en). Acesso em 23 de agosto de 2017 às 20:03.
 
-[6]ftp:// [ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf](http://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf)
+[6] eXtreme Programming. Disponível em[ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf](ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf). Acesso em 23 de agosto de 2017 às 21:34.
 
-[7] [http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498](http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498)
+[7] eXtreme Programming. Disponível em [http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498](http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498). Acesso em 22 de agosto de 2017 às 20:34.
 
-[8] [https://leankit.com/learn/kanban/what-is-kanban](https://leankit.com/learn/kanban/what-is-kanban)
+[8] Kanban. Disponível em [https://leankit.com/learn/kanban/what-is-kanban](https://leankit.com/learn/kanban/what-is-kanban). Acesso em 23 de agosto de 2017 às 21:18.
 
-[9] [https://www.culturaagil.com.br/kanban-do-inicio-ao-fim](https://www.culturaagil.com.br/kanban-do-inicio-ao-fim)
+[9] Kanban. Disponível em [https://www.culturaagil.com.br/kanban-do-inicio-ao-fim](https://www.culturaagil.com.br/kanban-do-inicio-ao-fim). Acesso em 23 de agosto de 2017 às 21:42.
 
-[10] [https://br.atlassian.com/agile/kanban](https://br.atlassian.com/agile/kanban)
+[10] Kanban. Disponível em [https://br.atlassian.com/agile/kanban](https://br.atlassian.com/agile/kanban). Acesso em 23 de agosto de 2017 às 20:52.
 
-[11] [http://www.scaledagileframework.com/](http://www.scaledagileframework.com/)
+[11] SAFe. Disponível em [http://www.scaledagileframework.com/](http://www.scaledagileframework.com/). Acesso em 23 de agosto de 2017 às 21:32.
