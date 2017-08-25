@@ -1,6 +1,8 @@
 # 1. Introdução
 
-# 2. Rich Picture
+Essa reunião tem o objetivo de definir o escopo do projeto e o processo que será seguido. Essa tarefas foram feitas com o auxílio de alguns métodos, como o _rich picture_ e 0 5W1H.
+
+# 2. _Rich Picture_
 
 # 3. 5W1H
 <table>
