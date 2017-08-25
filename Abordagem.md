@@ -31,7 +31,7 @@
 &nbsp;&nbsp;[2.5. kanban](#24-kanban)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.5.1. Definição](#251-definição)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.5.2. Recursos Incorporados](#252-recursos-incorporados)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.5.3. Justificativa](#253-justificativa)
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5.3. Justificativa](#253-justificativa)  
 [3. Processo](#3-processo)  
 [4. Referências](#4-referencia)  
 
