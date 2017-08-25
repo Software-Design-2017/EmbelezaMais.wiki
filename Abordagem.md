@@ -8,6 +8,32 @@
 | 24/08/2017 | 4.0 | SAFe. | Allan |
 | 24/08/2017 | 5.0 | XP. | Ronyell Henrique |
 
+# Índice
+[1. Introdução](#1-introdução)   
+[2. Posicionamento](#2-fundamentação)   
+&nbsp;&nbsp;[2.1. Scrum](#21-scrum)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1.1. Definição](#211-definição)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1.2. Recursos Incorporados](#212-recursos-incorporados)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1.3. Justificativa](#213-justificativa)  
+&nbsp;&nbsp;[2.2. SAFe](#21-safe)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2.1. Definição](#221-definição)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2.2. Recursos Incorporados](#222-recursos-incorporados)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2.3. Justificativa](#223-justificativa)  
+&nbsp;&nbsp;[2.3. eXtreme Programming(XP)](#23-extreme-programming-(xp))  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3.1. Definição](#231-definição)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3.2. Recursos Incorporados](#232-recursos-incorporados)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3.3. Justificativa](#233-justificativa)  
+&nbsp;&nbsp;[2.4. RUP](#24-rup)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Definição](#241-definição)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Recursos Incorporados](#242-recursos-incorporados)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Justificativa](#243-justificativa)  
+&nbsp;&nbsp;[2.5. kanban](#24-kanban)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5.1. Definição](#251-definição)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5.2. Recursos Incorporados](#252-recursos-incorporados)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5.3. Justificativa](#253-justificativa)
+[3. Processo](#3-processo)  
+[4. Referências](#4-referencia)  
+
 # 1. Introdução
 
 Este documento tem o propósito de explorar as metodologias, abordagens e processos utilizados para a criação da abordagem que será utilizada neste projeto, bem como destacar os principais recursos adquiridos de cada uma delas para o enriquecimento do processo de desenvolvimento desenhado pela equipe.
