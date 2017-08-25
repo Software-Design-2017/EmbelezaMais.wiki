@@ -6,7 +6,7 @@
 ## **Artefatos**
  * [Termo de abertura][Termo Abertura]
  * [Documento de Visão][Documento de Visão]
- * [Documento de Arquitetura][Documento de Arquitetura]
+ * [Abordagem][Abordagem]
  * [Documento de Metodologia][Documento de Metodologia]
  * [Plano de Gerenciamento de Configuração de _Software_][GCS]
  * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
