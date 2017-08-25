@@ -2,7 +2,7 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|20/08/2017 |  1.0   | Ferramentas e Políticas| Ronyell Henrique|
+|23/08/2017 |  1.0   | Ferramentas e Políticas| Ronyell Henrique|
 
 -----
   
