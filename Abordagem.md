@@ -28,6 +28,8 @@ A fim de disseminar o conhecimento entre todos os membros da equipe, é feito um
 
 Ao final de um _Sprint_, a equipe apresenta as funcionalidades implementadas em uma _Sprint Review Meeting_. Finalmente, faz-se uma _Sprint Retrospective_ e a equipe parte para o planejamento do próximo Sprint. Assim reinicia-se o ciclo [2].
 
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/SCRUM.jpg">
+
 ### 2.1.2 Recursos Incorporados
 
 _Product Backlog;_
@@ -63,6 +65,8 @@ Esse framework é baseado nos princípios ágeis e no Lean Software, possuindo o
  Os níveis propostos pelo SAFe que foram incorporados pela equipe, foram adaptados para se adequar ao tamanho da equipe, já que o SAFe foi construído para, idealmente, gerenciar grandes quantidades de equipes ágeis.
 
  Pode-se dizer que a utilização de aspectos do XP, Kanban e Scrum no processo de desenvolvimento da equipe foi uma influência direta da utilização destes no próprio framework SAFe, enfatizando, com isso, mais um recurso adquirido.
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/SAFE.jpg">
 
 ### 2.2.3 Justificativa
 
@@ -110,6 +114,8 @@ As base do _eXtreme Programming_ é constituída por doze práticas, são elas:
 
 Nota-se que grande parte das práticas do XP tem como objetivo mais significativo a melhoria do exercício da programação, porém não se limita apenas a essas tarefas e engloba todo o processo do projeto.
 
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/XP.jpg">
+
 ### 2.3.2 Recursos Incorporados
 
 **Integração Contínua (****Continuous Integration****)** - O código é integrado constantemente, isso evita que se gaste muito tempo corrigindo possíveis erros.
@@ -153,6 +159,8 @@ Além disto, o RUP é composto de 4 fases e 9 disciplinas, e estas fases são co
 - Construção: Foco no desenvolvimento do projeto
 - Transição: Foco na implantação do projeto
 
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/RUP.jpg">
+
 ### 2.4.2 Recursos Incorporados
 
  Documento de Visão
@@ -191,24 +199,24 @@ Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada
 
 # 4. Referências
 
-[1] - Learn About Scrum. Disponível em [https://www.scrumalliance.org/why-scrum](https://www.scrumalliance.org/why-scrum). Acesso em 22 de agosto de 2017 às 20:10.
+> [1] - Learn About Scrum. Disponível em [https://www.scrumalliance.org/why-scrum](https://www.scrumalliance.org/why-scrum). Acesso em 22 de agosto de 2017 às 20:10.
 
-[2] - Scrum. Disponível em [http://www.desenvolvimentoagil.com.br/scrum/](http://www.desenvolvimentoagil.com.br/scrum/). Acesso em 23 de agosto de 2017 às 20:30.
+> [2] - Scrum. Disponível em [http://www.desenvolvimentoagil.com.br/scrum/](http://www.desenvolvimentoagil.com.br/scrum/). Acesso em 23 de agosto de 2017 às 20:30.
 
-[3] - Scrum. Disponível em [https://www.culturaagil.com.br/como-funciona-o-scrum/](https://www.culturaagil.com.br/como-funciona-o-scrum/). Acesso em 23 de agosto de 2017 às 20:30.
+> [3] - Scrum. Disponível em [https://www.culturaagil.com.br/como-funciona-o-scrum/](https://www.culturaagil.com.br/como-funciona-o-scrum/). Acesso em 23 de agosto de 2017 às 20:30.
 
-[4] Kruchten, Phillippe. (2003), Introdução ao RUP: Rational Unified Process, Primeira Edição, Ciência Moderna.
+> [4] Kruchten, Phillippe. (2003), Introdução ao RUP: Rational Unified Process, Primeira Edição, Ciência Moderna.
 
-[5] User Stories. Disponível em [https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en](https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en). Acesso em 23 de agosto de 2017 às 20:03.
+> [5] User Stories. Disponível em [https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en](https://www.ibm.com/developerworks/community/blogs/rationalbrasil/entry/user-stories?lang=en). Acesso em 23 de agosto de 2017 às 20:03.
 
-[6] eXtreme Programming. Disponível em[ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf](ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf). Acesso em 23 de agosto de 2017 às 21:34.
+> [6] eXtreme Programming. Disponível em[ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf](ftp://ftp.ufv.br/dpi/mestrado/XP/A%20-%20XP%20e%20Qualidade/Bonato,%20A%20-%20XP%20e%20Qualidade.pdf). Acesso em 23 de agosto de 2017 às 21:34.
 
-[7] eXtreme Programming. Disponível em [http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498](http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498). Acesso em 22 de agosto de 2017 às 20:34.
+> [7] eXtreme Programming. Disponível em [http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498](http://www.devmedia.com.br/extreme-programming-conceitos-e-praticas/1498). Acesso em 22 de agosto de 2017 às 20:34.
 
-[8] Kanban. Disponível em [https://leankit.com/learn/kanban/what-is-kanban](https://leankit.com/learn/kanban/what-is-kanban). Acesso em 23 de agosto de 2017 às 21:18.
+> [8] Kanban. Disponível em [https://leankit.com/learn/kanban/what-is-kanban](https://leankit.com/learn/kanban/what-is-kanban). Acesso em 23 de agosto de 2017 às 21:18.
 
-[9] Kanban. Disponível em [https://www.culturaagil.com.br/kanban-do-inicio-ao-fim](https://www.culturaagil.com.br/kanban-do-inicio-ao-fim). Acesso em 23 de agosto de 2017 às 21:42.
+> [9] Kanban. Disponível em [https://www.culturaagil.com.br/kanban-do-inicio-ao-fim](https://www.culturaagil.com.br/kanban-do-inicio-ao-fim). Acesso em 23 de agosto de 2017 às 21:42.
 
-[10] Kanban. Disponível em [https://br.atlassian.com/agile/kanban](https://br.atlassian.com/agile/kanban). Acesso em 23 de agosto de 2017 às 20:52.
+> [10] Kanban. Disponível em [https://br.atlassian.com/agile/kanban](https://br.atlassian.com/agile/kanban). Acesso em 23 de agosto de 2017 às 20:52.
 
-[11] SAFe. Disponível em [http://www.scaledagileframework.com/](http://www.scaledagileframework.com/). Acesso em 23 de agosto de 2017 às 21:32.
+> [11] SAFe. Disponível em [http://www.scaledagileframework.com/](http://www.scaledagileframework.com/). Acesso em 23 de agosto de 2017 às 21:32.
