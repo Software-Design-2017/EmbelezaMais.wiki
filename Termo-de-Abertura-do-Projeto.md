@@ -143,6 +143,6 @@
 
 
 ### 13. Referências
-Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675. Acesso em 17 de agosto de 2017 às 22:13.
+> Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675. Acesso em 17 de agosto de 2017 às 22:13.
 
-Perspectivas 2017 - Cosméticos: inovação e diversificação de produtos estimulam vendas no país e no exterior. Disponível em https://www.quimica.com.br/perspectivas-2017-cosmeticos-inovacao-e-diversificacao-de-produtos-estimulam-vendas-no-pais-e-tambem-no-exterior/. Acesso em 17 de agosto de 2017 às 21:22.
+> Perspectivas 2017 - Cosméticos: inovação e diversificação de produtos estimulam vendas no país e no exterior. Disponível em https://www.quimica.com.br/perspectivas-2017-cosmeticos-inovacao-e-diversificacao-de-produtos-estimulam-vendas-no-pais-e-tambem-no-exterior/. Acesso em 17 de agosto de 2017 às 21:22.
