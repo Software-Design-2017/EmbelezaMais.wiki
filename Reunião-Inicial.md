@@ -57,3 +57,6 @@ Essa reunião tem o objetivo de definir o escopo do projeto e o processo que ser
        </td>
     </tr>
 </table>
+
+# 4. Processo
+A diagramação do processo se encontra no documento de [Abordagem](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem).
