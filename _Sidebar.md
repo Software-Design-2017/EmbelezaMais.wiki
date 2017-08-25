@@ -23,7 +23,7 @@
 [Termo Abertura]:https://
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
 [Documento de Arquitetura]:https://
-[Documento de Metodologia]:https://
+[Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
 [GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://
