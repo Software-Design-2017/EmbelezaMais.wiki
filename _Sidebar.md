@@ -22,7 +22,7 @@
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [26/08 - _Features_]:https://
 
-[Termo Abertura]:https://
+[Termo Abertura]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Termo-de-Abertura-do-Projeto
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
 [Documento de Arquitetura]:https://
 [Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
