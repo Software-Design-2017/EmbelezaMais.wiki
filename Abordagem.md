@@ -19,7 +19,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2.1. Definição](#221-definição)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2.2. Recursos Incorporados](#222-recursos-incorporados)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2.3. Justificativa](#223-justificativa)  
-&nbsp;&nbsp;[2.3. eXtreme Programming(XP)](#23-extreme-programming-(xp))  
+&nbsp;&nbsp;[2.3. eXtreme Programming(XP)](#23-extreme-programming-xp)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3.1. Definição](#231-definição)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3.2. Recursos Incorporados](#232-recursos-incorporados)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3.3. Justificativa](#233-justificativa)  
