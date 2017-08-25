@@ -183,7 +183,7 @@ Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada
 
 ### 2.5.3 Justificativa
 
- Por trazer essa abordagem bastante visual, o kanban ajuda a equipe a ter uma visão mais clara sobre o andamento do projeto, além de facilitar a escolha de tarefas a serem priorizadas. O kanban se relaciona completamente com a integração contínua, pois ambas se concentram nas entregas _just-in-time_ de valor_,_ ou seja, ele torna mais fácil a otimização do fluxo de trabalho, o que gera mais valor ao produto.
+ Por trazer essa abordagem bastante visual, o kanban ajuda a equipe a ter uma visão mais clara sobre o andamento do projeto, além de facilitar a escolha de tarefas a serem priorizadas. O kanban se relaciona completamente com a integração contínua, pois ambas se concentram nas entregas _just-in-time_ de valor, ou seja, ele torna mais fácil a otimização do fluxo de trabalho, o que gera mais valor ao produto.
 
  O kanban também serve como um limitador da quantidade de trabalho em andamento, com o _work in progress (WIP)_, o que limita gargalos.
 
