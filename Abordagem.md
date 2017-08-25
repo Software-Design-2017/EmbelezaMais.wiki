@@ -7,6 +7,7 @@
 | 23/08/2017 | 3.0 | Fundamentação RUP. | Marcelo Augusto |
 | 24/08/2017 | 4.0 | SAFe. | Allan |
 | 24/08/2017 | 5.0 | XP. | Ronyell Henrique |
+| 24/08/2017 | 6.0 | Imagens do Processo | Marcelo Augusto |
 
 # Índice
 [1. Introdução](#1-introdução)   
@@ -222,6 +223,27 @@ Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada
  O kanban também serve como um limitador da quantidade de trabalho em andamento, com o _work in progress (WIP)_, o que limita gargalos.
 
 # 3. Processo
+
+## 3.1 Processo Geral
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_geral.png">
+
+## 3.2 Definir Escopo do Projeto
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_definirEscopo.png">
+
+## 3.3 Identificar Features
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarFeatures.png">
+
+## 3.4 Gerenciamento de Mudança de Requisitos
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_gerenciamentoDeMudanca.png">
+
+## 3.5 Identificar Histórias
+
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarHistorias.png">
+
 
 # 4. Referências
 
