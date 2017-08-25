@@ -2,6 +2,7 @@
 
 ## **Reuniões**
 * [16/08 - Inicial][16/08 - Inicial]
+* [26/08 - _Features_][26/08 - _Features_]
 
 ## **Artefatos**
  * [Termo de abertura][Termo Abertura]
@@ -19,6 +20,8 @@
  * [Resultados][Sprint Results 1]
 
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
+[26/08 - _Features_]:https://
+
 [Termo Abertura]:https://
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
 [Documento de Arquitetura]:https://
@@ -26,5 +29,6 @@
 [GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
+
 [Sprint Planning 1]:https://
 [Sprint Results 1]:https://
