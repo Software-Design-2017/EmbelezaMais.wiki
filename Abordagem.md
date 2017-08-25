@@ -228,22 +228,31 @@ Mesmo nascendo na indústria, hoje o kanban é uma ferramenta bastante utilizada
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_geral.png">
 
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_geral.png)
+
 ## 3.2 Definir Escopo do Projeto
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_definirEscopo.png">
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_definirEscopo.png)
 
 ## 3.3 Identificar Features
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarFeatures.png">
 
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarFeatures.png)
+
 ## 3.4 Gerenciamento de Mudança de Requisitos
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_gerenciamentoDeMudanca.png">
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_gerenciamentoDeMudanca.png)
 
 ## 3.5 Identificar Histórias
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarHistorias.png">
 
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/processo_identificarHistorias.png)  
 
 # 4. Referências
 
