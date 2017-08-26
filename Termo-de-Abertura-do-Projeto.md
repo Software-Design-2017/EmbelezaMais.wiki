@@ -105,12 +105,11 @@
 
 | - | Quantidade | Valor Unitário | Total |
 |:----:|:------:|:---------:|:-----:|
-| Integrante da Equipe de Desenvolvimento no Processo Unificado | R$ 918,00 | 6 | R$ 5.508,00 |
-| Gerente de Projeto Método Ágil | 7 | R$1.519,14 | R$10.633,98 |
+| Membro da Equipe | 7 | R$1.519,14 | R$10.633,98 |
 | Monitor | 1 | R$506,38 | R$506,38 |
 | Link de Internet | 7 | R$ 2.200,00 | R$ 15.400,00 |
-| Total | - | - | R$27.882,96 |
-| Total + Taxa de risco (15%) | - | - | R$32.065,40 |
+| Total | - | R$27.629,77 | - |
+| Total + Taxa de risco (15%) | - |R$31.774,24 | - |
 
 
 ### 11. Lista das Partes Interessadas
