@@ -1,16 +1,22 @@
 <h1 align="center">Embeleza Mais</h1>
 
-## **Reuniões**
-* [16/08 - Inicial][16/08 - Inicial]
-* [26/08 - _Features_][26/08 - _Features_]
-
 ## **Artefatos**
  * [Termo de abertura][Termo Abertura]
  * [Documento de Visão][Documento de Visão]
+ * [Documento de Arquitetura][Documento de Arquitetura]
+ * [Engenharia de Requisitos][Engenharia de Requisitos]
  * [Abordagem][Abordagem]
- * [Plano de Gerenciamento de Configuração de _Software_][GCS]
+ * [Modelagem do Processo][Modelagem do Processo]
+ * [Quadro 5W1H][Quadro 5W1H]
+ * [Rich Picture][Rich Picture]
  * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
  * [Cronograma][Cronograma]
+
+## **Gerenciamento do Projeto**
+ * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
+ * [Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
+ * [Plano de Gerenciamento de Custos][Plano de Gerenciamento de Custos]
+ * [Plano de Gerenciamento de Configuração de _Software_][GCS]
 
 
 ## **Sprints**
@@ -24,11 +30,20 @@
 
 [Termo Abertura]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Termo-de-Abertura-do-Projeto
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
+[Engenharia de Requisitos]:https://
 [Documento de Arquitetura]:https://
+[Engenharia de Requisitos]:https://
 [Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
-[GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
+[Modelagem do Processo]:https://
+[Quadro 5W1H]:https://
+[Rich Picture]:https://
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
+
+[Plano de Gerenciamento de Projeto]:https://
+[Plano de Gerenciamento de Riscos]:https://
+[Plano de Gerenciamento de Custos]:https://
+[GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
 
 [Sprint Planning 1]:https://
 [Sprint Results 1]:https://
