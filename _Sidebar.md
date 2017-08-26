@@ -34,9 +34,9 @@
 [Documento de Arquitetura]:https://
 [Engenharia de Requisitos]:https://
 [Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
-[Modelagem do Processo]:https://
-[Quadro 5W1H]:https://
-[Rich Picture]:https://
+[Modelagem do Processo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Modelagem-do-Processo
+[Quadro 5W1H]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/5W1H
+[Rich Picture]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Rich-Picture
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
 
