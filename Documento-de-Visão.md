@@ -106,6 +106,8 @@ BeautyDate.Disponível em &lt;https://beautydate.com.br&gt;. Acesso em: 19/08/20
 
 <p align = "justify"> É um site de serviço de agendamento online para estabelecimentos de beleza, onde os clientes escolhem os estabelecimentos e profissionais de sua preferência, definindo o dia e horário do agendamento.</p>
 
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Beautydate.png)
+
 # **4. Envolvidos**
 
 | **NOME** | **DESCRIÇÃO** | **PRINCIPAIS RESPONSABILIDADES** |
