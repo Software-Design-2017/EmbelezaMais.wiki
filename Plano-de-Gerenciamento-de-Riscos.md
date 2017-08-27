@@ -3,8 +3,8 @@
   |**Data**   |  **Versão**  | **Descrição**  |                        **Autor(es)**|
   |------------ |------------ |--------------------------------------| ------------------|
   |27/08/2017   |1.0|          Abertura do Documento                  |Ronyell Henrique|
-  |27/08/2017  | 2.0 |         Introdução/EAR                        | Ronyell Henrique|
-  |27/08/2017  | 3.0  |        SWOT/Análise quantitativa dos Riscos   |Ronyell Henrique|
+  |27/08/2017  | 2.0 |         Introdução/EAR                        | Ronyell Henrique, Allan Nobre|
+  |27/08/2017  | 3.0  |        SWOT/Análise quantitativa dos Riscos   |Ronyell Henrique, Allan Nobre|
   |27/08/2017 |  4.0   |       Registro dos Riscos                   | Ronyell Henrique|
 
 # 1. Introdução
@@ -16,6 +16,8 @@ escopo, etc. O documento define como será identificado, mantido e
 controlado todos os riscos.
 
 # 2. Estrutura Análitica de Riscos
+
+A EAR é uma representação hierárquica dos riscos, de acordo com suas categorias de riscos.
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/EAR.png">
 
@@ -67,6 +69,10 @@ como por exemplo erros de pontuação de histórias de usuário.
 identificados.
 
 # 3. *Strengths-Weaknesses*-*Opportunities-Threats(*SWOT*)*
+
+Ao conhecer as forças, oportunidades, fraquezas e ameaças que influem no projeto é possível planejar-se e projetar soluções mais eficientes. Dessa forma, utiliza-se a análise SWOT, conhecida também como FOFA (Forças-Oportunidades-Fraquezas-Ameaças), no planejamento estratégico das empresas ou de novos projetos, pois consiste na realização de um diagnóstico completo sobre o negócio e o ambiente que o cerca, permitindo, assim, um embasamento para formular estratégias de gestão e marketing com mais segurança.
+
+O resultado da análise é a criação da matriz, também chamada de Matriz SWOT, que ajuda a identificar os principais fatores internos a serem trabalhados e os pontos externos que demandam atenção. Segue abaixo a Matriz SWOT do Embeleza Mais.
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/FOFA.png">
 
