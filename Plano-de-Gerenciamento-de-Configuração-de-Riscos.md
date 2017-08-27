@@ -157,12 +157,112 @@ baixo risco.
 </tbody></table>
 
 ## 5.2 Riscos Externos
-
+<table class="table table-bordered table-hover table-condensed">
+<tbody><tr>
+<td><b>Risco</b></td>
+<td><b>Impacto</b></td>
+<td><b>Probabilidade</b></td>
+<td><b>Prevenção</b></td>
+<td><b>Resposta</b></td>
+<td><b>Prioridade</b></td>
+</tr>
+<tr>
+<td>Ausência de cliente</td>
+<td>Médio</td>
+<td>Média</td>
+<td>Definir o escopo utilizando técnicas</td>
+<td>Revisar escopo</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Professores da Universidade de Brasília entrar em greve</td>
+<td>Muito Alto</td>
+<td>Alta</td>
+<td>-</td>
+<td>-</td>
+<td>20</td>
+</tr>
+</tbody></table>
   
 ## 5.3 Riscos de Organização
+<table class="table table-bordered table-hover table-condensed">
+<tbody><tr>
+<td><b>Risco</b></td>
+<td><b>Impacto</b></td>
+<td><b>Probabilidade</b></td>
+<td><b>Prevenção</b></td>
+<td><b>Resposta</b></td>
+<td><b>Prioridade</b></td>
+</tr>
+<tr>
+<td>Falta de comprometimento ou desistência da disciplina por algum integrante da equipe</td>
+<td>Muito Alto</td>
+<td>Baixa</td>
+<td>Motivar membros</td>
+<td>Re-distribuir tarefas</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Falta de comunicação entre os membros da equipe</td>
+<td>Alto</td>
+<td>Muito Baixo</td>
+<td>Utilizar meios de comunicação online</td>
+<td>Incorporar novos meios de comunicação</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Dependência entre tarefas</td>
+<td>Muito Alto</td>
+<td>Alto</td>
+<td>Utilizar pareamento</td>
+<td>Reanalisar tarefas</td>
+<td>20</td>
+</tr>
+</tbody></table>
 
 ## 5.4 Riscos de Gerência do Projeto
-
+<table class="table table-bordered table-hover table-condensed">
+<tbody><tr>
+<td><b>Risco</b></td>
+<td><b>Impacto</b></td>
+<td><b>Probabilidade</b></td>
+<td><b>Prevenção</b></td>
+<td><b>Resposta</b></td>
+<td><b>Prioridade</b></td>
+</tr>
+<tr>
+<td>Escopo muito grande</td>
+<td>Médio</td>
+<td>Muito Alta</td>
+<td>Delimitar e priorizar escopo</td>
+<td>Replanejar escopo</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Escopo mal definido</td>
+<td>Muito Alto</td>
+<td>Baixo</td>
+<td>Identificar requisitos utilizando técnicas de elicitação</td>
+<td>Redefinir Escopo</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Estimativa de esforço erroneamente</td>
+<td>Alto</td>
+<td>Alto</td>
+<td>-</td>
+<td>Re-atribuição de pontos sobre histórias de usuário</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Atraso na entrega de tarefas</td>
+<td>Muito Alto</td>
+<td>Muito alto</td>
+<td>Utilização de um cronograma com atribuição de tempo suficiente</td>
+<td>Reavaliar cronograma</td>
+<td>25</td>
+</tr>
+</tbody></table>
 
 
 6. Referências
