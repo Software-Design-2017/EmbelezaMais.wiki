@@ -267,6 +267,6 @@ baixo risco.
 </tbody></table>
 
 
-6. Referências
+# 6. Referências
 
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.
