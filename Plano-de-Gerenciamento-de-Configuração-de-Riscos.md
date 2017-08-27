@@ -17,7 +17,8 @@ controlado todos os riscos.
 
 # 2. Estrutura Análitica de Riscos
 
-IMAGEM
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/EAR.png">
+
 
 ## 2.1 Descrição dos itens da EAR
 
@@ -67,7 +68,8 @@ identificados.
 
 # 3. *Strengths-Weaknesses*-*Opportunities-Threats(*SWOT*)*
 
-IMAGEM
+<img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/FOFA.png">
+
 
 # 4. Análise quantitativa dos riscos
 
