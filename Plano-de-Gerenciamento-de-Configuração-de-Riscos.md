@@ -1,0 +1,170 @@
+### **Histórico de Revisão**
+
+  |**Data**   |  **Versão**  | **Descrição**  |                        **Autor(es)**|
+  |------------ |------------ |--------------------------------------| ------------------|
+  |27/08/2017   |1.0|          Abertura do Documento                  |Ronyell Henrique|
+  |27/08/2017  | 2.0 |         Introdução/EAR                        | Ronyell Henrique|
+  |27/08/2017  | 3.0  |        SWOT/Análise quantitativa dos Riscos   |Ronyell Henrique|
+  |27/08/2017 |  4.0   |       Registro dos Riscos                   | Ronyell Henrique|
+
+# 1. Introdução
+
+O objetivo deste documento é explicitar como acontecerá o gerenciamento
+de riscos. O gerenciamento de riscos está incluso no processo de
+gerenciamento de projeto que inclui, além dos riscos, pessoas, custos,
+escopo, etc. O documento define como será identificado, mantido e
+controlado todos os riscos.
+
+# 2. Estrutura Análitica de Riscos
+
+IMAGEM
+
+## 2.1 Descrição dos itens da EAR
+
+### 2.1.1 Técnico
+
+**Tecnologia** - É relativo a riscos relacionados a tecnologias e
+ferramentas utilizadas no projeto.
+
+**Requisitos** - Refere-se a riscos ligados aos requisitos, bem como
+serão geridos.
+
+**Qualidade** - Corresponde a riscos que estão relacionados a qualidade
+do *software* construído.
+
+### 2.1.2 Externo
+
+**Mercado** - Representa os riscos relacionados com o mercado em que o
+produto será inserido.
+
+**Cliente** - Diz respeito aos riscos relacionados com o cliente, como
+aprovação da solução. No caso do EmbelezaMais da ausência um cliente
+específico também representa um risco.
+
+**Ambiente** - Condiz com os riscos referentes ao ambiente que os
+estudantes estão inseridos, no caso desse projeto um risco a ser
+registrado seria a realização de greves.
+
+### 2.1.3 Organizacional
+
+**Recursos Humanos** - Corresponde aos riscos relacionados aos recursos
+humanos, bem como o comprometimento da equipe de desenvolvimento e falta
+de comunicação entre as partes envolvidas.
+
+**Priorização** - São riscos relacionados aos erros de priorização,
+gerando atrasos nas entregas, por existir dependências entre as tarefas.
+
+### 2.1.4 Gerência de Projeto
+
+**Planejamento** - São riscos relacionados a erros de planejamento, como
+tarefas grandes em períodos curtos.
+
+**Estimativa** - São erros que dizem respeito a erros de estimativa,
+como por exemplo erros de pontuação de histórias de usuário.
+
+**Controle** - São riscos referentes a falta de ação sobre riscos
+identificados.
+
+# 3. *Strengths-Weaknesses*-*Opportunities-Threats(*SWOT*)*
+
+IMAGEM
+
+# 4. Análise quantitativa dos riscos
+
+A análise quantitativa dos riscos será feita através da matriz de
+probabilidade e impacto, cada risco é classificado de acordo com a sua
+probabilidade de ocorrência e impacto em um objetivo, se ele realmente
+ocorrer. A organização deve determinar que combinações de probabilidade
+e impacto resultam em uma classificação de alto risco, risco moderado e
+baixo risco.
+
+## 4.1 Probabilidade
+
+  |**Probabilidade**   |**Intervalo(%)**  | **Peso**|
+  |------------------- |----------------- |----------|
+  |Muito Baixa         |0 - 20           |  1|
+  |Baixa               |21 - 40         |   2|
+  |Média               |41 - 60        |    3|
+  |Alta                |61 - 80       |     4|
+  |Muito Alta          |81 - 100     |      5|
+
+## 4.2 Impacto
+
+  |**Impacto**   |**Descrição**                                       |**Peso**|
+  |------------- |--------------------------------------------------- |----------|
+  |Muito Baixo   |Quase imperceptível para o projeto                  |1|
+  |Baixo         |Emite pouco impacto sobre o projeto                 |2|
+  |Médio         |Existe um impacto considerável, mas é recuperável   |3|
+  |Alto          |Existe grande impacto no projeto                    |4|
+  |Muito Alto    |Impede o prosseguimento do projeto                  |5|
+
+### 
+
+### 4.3 Prioridade
+
+ | **P / I**    | Muito Baixo  | Baixo  | Médio   |Alto   |Muito Alto|
+ | -------------| -------------| -------| ------- |------ |------------|
+ | Muito Baixa |  1            | 2      | 3       |4      |5|
+ | Baixa       |  2            | 4      | 6       |8      |10|
+ | Média       |  3            | 6      | 9       |12     |15|
+ | Alta        |  4            | 8      | 12      |16     |20|
+ | Muito Alta  |  5            | 10     | 15      |20     |25|
+
+# 5. Registro dos Riscos Identificados
+
+## 5.1 Riscos Técnicos
+<table class="table table-bordered table-hover table-condensed">
+<tbody>
+<td><b>Risco</b></td>
+<td><b>Impacto</b></td>
+<td><b>Probabilidade</b></td>
+<td><b>Prevenção</b></td>
+<td><b>Resposta</b></td>
+<td><b>Prioridade</b></td>
+</tr>
+<tr>
+<td>Dificuldade com as tecnologias utilizadas</td>
+<td>Muito Alto</td>
+<td>Média</td>
+<td>Realização de treinamentos e pareamento</td>
+<td>Pareamento</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Dificuldade de Identificar requisitos</td>
+<td>Muito Alto</td>
+<td>Muito Baixa</td>
+<td>Utilizar técnicas para elicitar requisitos</td>
+<td>Refinar e replanejar obtenção de requisitos</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Dificuldade na rastreabilidade de requisitos</td>
+<td>Alto</td>
+<td>Baixa</td>
+<td>Definir rastreabilidade</td>
+<td>Inspecionar requisito</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Complexidade na manutenção do código</td>
+<td>Alto</td>
+<td>Baixa</td>
+<td>Definir padrões</td>
+<td>Revisar código e utilização do pareamento</td>
+<td>8</td>
+</tr>
+</tbody></table>
+
+## 5.2 Riscos Externos
+
+  
+## 5.3 Riscos de Organização
+
+## 5.4 Riscos de Gerência do Projeto
+
+
+
+6. Referências
+
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.
