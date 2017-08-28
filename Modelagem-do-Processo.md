@@ -3,6 +3,7 @@
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
 |23/08/2017 |  1.0   | Modelagem do Processo | Toda a Equipe|
+|23/08/2017 |  2.0   | Ajustes na modelagem do Processo | João Paulo|
 |23/08/2017 |  2.0   | Introdução, Descrição Inicial do Processo Geral | Allan Nobre|
 
 # 1. Introdução
