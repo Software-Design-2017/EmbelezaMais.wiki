@@ -33,7 +33,6 @@
 
 [Termo Abertura]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Termo-de-Abertura-do-Projeto
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
-[Engenharia de Requisitos]:https://
 [Documento de Arquitetura]:https://
 [Engenharia de Requisitos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Engenharia-de-Requisitos
 [Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
