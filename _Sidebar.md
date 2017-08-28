@@ -35,7 +35,7 @@
 [Documento de Visão]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o
 [Engenharia de Requisitos]:https://
 [Documento de Arquitetura]:https://
-[Engenharia de Requisitos]:https://
+[Engenharia de Requisitos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Engenharia-de-Requisitos
 [Abordagem]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem
 [Modelagem do Processo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Modelagem-do-Processo
 [Quadro 5W1H]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/5W1H
