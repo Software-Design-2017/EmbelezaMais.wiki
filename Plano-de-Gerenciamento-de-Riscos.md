@@ -183,7 +183,7 @@ baixo risco.
 <td>9</td>
 </tr>
 <tr>
-<td>Professores da Universidade de Brasília entrar em greve</td>
+<td>Professores da Universidade de Brasília entrarem em greve</td>
 <td>Muito Alto</td>
 <td>Alta</td>
 <td>-</td>
