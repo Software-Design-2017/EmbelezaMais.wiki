@@ -49,7 +49,14 @@
 
   #### 2.2. Descrição dos Ciclos de Vida
    ##### **2.2.1 Adaptativo**
+<p align = "justify">“Em um ciclo de vida adaptativo, o produto é desenvolvido através de múltiplas iterações e um escopo detalhado é definido para cada iteração somente no início da mesma.” (PMBOK 5º Edição Pg. 38, 2013</p>
+<p align = "justify">Os modelos ágeis utilizados descritos na área de abordagem utilizada pelo trabalho explicita bem um ciclo de vida adaptativo, onde temos as múltiplas iterações em que o escopo da iteração é definido sempre ao início das mesmas.</p>
+
    ##### **2.2.1 Iterativo e Incremental**
+<p align = "justify">“Ciclos de vida iterativos e incrementais são aqueles em que as fases do projeto (também chamadas de iterações) intencionalmente repetem uma ou mais atividades de projeto à medida que a compreensão do produto pela equipe do projeto aumenta.” (PMBOK 5º Edição Pg. 45, 2013)</p>
+<p align = "justify">Já o RUP é o exemplo de ciclo iterativo incremental utilizado durante o trabalho, onde ele trás suas iteração e incrementos em seus documentos que servirão de apoio para o grupo ao longo do desenvolvimento do trabalho.</p>
+
+Os motivos de utilização de cada um dos ciclos está detalhado no documento de abordagem (Colocar link para o documento).
 
 ## 3. Baselines
   #### 3.1. Escopo
