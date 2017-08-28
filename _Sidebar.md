@@ -18,12 +18,13 @@
  * [Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
  * [Plano de Gerenciamento de Custos][Plano de Gerenciamento de Custos]
  * [Plano de Gerenciamento de Configuração de _Software_][GCS]
+
+
+## **Release**
+
  * [Planejamento da _Release_][Planejamento da Release]
-
-
-## **Sprints**
-
- ### **_Sprint 1_**
+ 
+### **_Sprint 1_**
  * [Planejamento][Sprint Planning 1]
  * [Resultados][Sprint Results 1]
 
