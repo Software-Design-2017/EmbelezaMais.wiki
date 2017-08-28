@@ -13,7 +13,19 @@
 
 [2. Ciclo de Vida do Projeto](#2-ciclo-de-vida-do-projeto)
 
-[3. Baselines](#3-baselines)  
+&nbsp;&nbsp;[2.1. Características dos ciclos de vida](#21-características-dos-ciclos-de-vida)
+
+&nbsp;&nbsp;[2.2. Descrições dos ciclos de vida](#22-descrições-dos-ciclos-de-vida)    
+
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2.1. Adaptativo](#221-adaptativo)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2.2. Iterativo e Incremental](#222-iterativo-e-incremental)  
+
+[3. Baselines](#3-baselines)
+
+&nbsp;&nbsp;[3.1. Escopo](#31-escopo)
+
+&nbsp;&nbsp;[3.2. Cronograma](#32-cronograma)  
 
 [4. Monitoramento e Controle](#4-monitoramento-e-controle)  
 
@@ -56,11 +68,21 @@
 <p align = "justify">“Ciclos de vida iterativos e incrementais são aqueles em que as fases do projeto (também chamadas de iterações) intencionalmente repetem uma ou mais atividades de projeto à medida que a compreensão do produto pela equipe do projeto aumenta.” (PMBOK 5º Edição Pg. 45, 2013)</p>
 <p align = "justify">Já o RUP é o exemplo de ciclo iterativo incremental utilizado durante o trabalho, onde ele trás suas iteração e incrementos em seus documentos que servirão de apoio para o grupo ao longo do desenvolvimento do trabalho.</p>
 
-Os motivos de utilização de cada um dos ciclos está detalhado no documento de abordagem (Colocar link para o documento).
+Os motivos de utilização de cada um dos ciclos está detalhado no [documento de abordagem](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Abordagem).
 
 ## 3. Baselines
-  #### 3.1. Escopo
-  #### 3.1. Cronograma
+  ### 3.1. Escopo
+
+<p align = "justify"> O EmbelezaMais será um sistema web que vai ser desenvolvido por meio da linguagem python/Django. </p>
+<p align = "justify"> A aplicação poderá ser utilizada por meio de navegadores web, estipulados nos requisitos de qualidade. A equipe se propõe a entregar as seguintes funcionalidades até o final da disciplina:</p>
+
+* <p align = "justify">.</p>
+* <p align = "justify">.</p>
+
+
+  ### 3.2. Cronograma
+
+<p align = "justify"> O cronograma do projeto pode ser visualizado em [cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftcUXc1Z3ljLVhFX2c#). </p>
 
 ## 4. Monitoramento E Controle
 
@@ -72,8 +94,8 @@ Os motivos de utilização de cada um dos ciclos está detalhado no documento de
 * <p align = "justify">Configuração de Software</p>
 
 ## 5. Planos de Gerenciamento do Trabalho
-* <p align = "justify">Plano de Gerenciamento do Projeto</p>
-* <p align = "justify">Plano de Gerenciamento de Risco</p>
-* <p align = "justify">Plano de Gerenciamento de Configuração de Software</p>
+* <p align = "justify">[Plano de Gerenciamento do Projeto](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto)</p>
+* <p align = "justify">[Plano de Gerenciamento de Risco](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos)</p>
+* <p align = "justify">[Plano de Gerenciamento de Configuração de Software](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)</p>
  
 ## 6. Referências
