@@ -16,7 +16,6 @@
 ## **Gerenciamento do Projeto**
  * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
  * [Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
- * [Plano de Gerenciamento de Custos][Plano de Gerenciamento de Custos]
  * [Plano de Gerenciamento de Configuração de _Software_][GCS]
 
 
@@ -45,7 +44,6 @@
 
 [Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Plano de Gerenciamento de Riscos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos
-[Plano de Gerenciamento de Custos]:https://
 [GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
 
 [Planejamento da Release]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Release
