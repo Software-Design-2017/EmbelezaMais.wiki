@@ -44,7 +44,7 @@
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
 
-[Plano de Gerenciamento de Projeto]:https://
+[Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Plano de Gerenciamento de Riscos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos
 [Plano de Gerenciamento de Custos]:https://
 [GCS]:https://github.com/Software-Design-2017/CortaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software
