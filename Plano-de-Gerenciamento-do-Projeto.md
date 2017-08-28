@@ -94,8 +94,8 @@ O cronograma do projeto pode ser visualizado em [cronograma](https://www.smartap
 * <p align = "justify">Configuração de Software</p>
 
 ## 5. Planos de Gerenciamento do Trabalho
-* <p align = "justify">[Plano de Gerenciamento do Projeto](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto)</p>
-* <p align = "justify">[Plano de Gerenciamento de Risco](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos)</p>
-* <p align = "justify">[Plano de Gerenciamento de Configuração de Software](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)</p>
+* [Plano de Gerenciamento do Projeto](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto)
+* [Plano de Gerenciamento de Risco](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [Plano de Gerenciamento de Configuração de Software](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
  
 ## 6. Referências
