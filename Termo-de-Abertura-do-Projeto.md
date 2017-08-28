@@ -10,6 +10,7 @@
 | 17/08/2017 | 6.0 | Requisitos de alto nível, Restrições | Hugo |
 | 17/08/2017 | 7.0 | Resumo do Orçamento | Ronyell |
 | 17/08/2017 | 8.0 | Lista das Partes Interessadas, Gerentes do Projeto | Igor |
+| 17/08/2017 | 9.0 | Revisão do Documento | João Paulo |
 
 
 [1. Justificativa do projeto](#1-justificativa-do-projeto)
