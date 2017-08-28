@@ -99,3 +99,5 @@ O cronograma do projeto pode ser visualizado em [cronograma](https://drive.googl
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
  
 ## 6. Referências
+
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - _EUA: Project Management Institute_, 2013.
