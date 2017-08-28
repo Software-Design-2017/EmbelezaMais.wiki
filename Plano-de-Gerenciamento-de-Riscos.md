@@ -255,7 +255,7 @@ baixo risco.
 <td>10</td>
 </tr>
 <tr>
-<td>Estimativa de esforço erroneamente</td>
+<td>Estimar esforço erroneamente</td>
 <td>Alto</td>
 <td>Alto</td>
 <td>-</td>
