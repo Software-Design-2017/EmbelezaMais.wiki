@@ -64,6 +64,16 @@ Os motivos de utilização de cada um dos ciclos está detalhado no documento de
 
 ## 4. Monitoramento E Controle
 
+<p align = "justify">O monitoramento será realizado pelo próprio grupo até a finalização do projeto. Todos os planos serão válidos até o fim e mutáveis, caso haja necessidade de mudanças. Vão ser confeccionados alguns planos de gerenciamento julgados necessários pela equipe de desenvolvimento e gerência, onde estes artefatos serão utilizados como apoio para a gerência e desenvolvimento do software.</p>
+<p align = "justify">Será realizado o monitoramento e controle de:</p>
+
+* <p align = "justify">Riscos</p>
+* <p align = "justify">Cronograma</p>
+* <p align = "justify">Configuração de Software</p>
+
 ## 5. Planos de Gerenciamento do Trabalho
+* <p align = "justify">Plano de Gerenciamento do Projeto</p>
+* <p align = "justify">Plano de Gerenciamento de Risco</p>
+* <p align = "justify">Plano de Gerenciamento de Configuração de Software</p>
  
 ## 6. Referências
