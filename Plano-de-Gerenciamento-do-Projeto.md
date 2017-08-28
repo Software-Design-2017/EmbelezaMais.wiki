@@ -82,7 +82,7 @@ Os motivos de utilização de cada um dos ciclos está detalhado no [documento d
 
   ### 3.2. Cronograma
 
-O cronograma do projeto pode ser visualizado em [cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftcUXc1Z3ljLVhFX2c#) .
+O cronograma do projeto pode ser visualizado em [cronograma](https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view) .
 
 ## 4. Monitoramento E Controle
 
