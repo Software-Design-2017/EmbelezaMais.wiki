@@ -62,4 +62,4 @@ O <i>Scrum master</i> da <i>sprint</i> em questão deverá revisar o código pre
 
 ## 4.0 Utilização de _Issues_
 
-<p align="justify">As <i>issues</i> do github serão utilizadas para que haja uma maior rastreabilidade entre os requisitos e a implementação da funcionalidade. Como as <i>issues</i> tem números únicos, os <i>commits</i> podem ser relacionados a uma <a  href="https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software#3-pol%C3%ADticas"><i>issue</i> específica</a>.<p>
+<p align="justify">As <i>issues</i> do github serão utilizadas para que haja uma maior rastreabilidade entre as histórias de usuário e a implementação da funcionalidade. Como as <i>issues</i> tem números únicos, os <i>commits</i> podem ser relacionados a uma <a  href="https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software#3-pol%C3%ADticas"><i>issue</i> específica</a>.<p>
