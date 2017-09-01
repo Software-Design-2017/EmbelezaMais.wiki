@@ -59,3 +59,7 @@ Exemplos:
 
 <p align="justify">O código será aprovado caso seja funcional e siga todas as especificações da folha de estilo com a aplicação das técnicas de programação, tais como: indentação, presença de <i>loggings</i>, comentários, ou seja, o uso de programação defensiva. Além disso o código deverá conter uma cobertura de testes mínima determinada pelo time.
 O <i>Scrum master</i> da <i>sprint</i> em questão deverá revisar o código presente em cada <i>pull request</i>. Caso não obedeça às regras e não seja explicado o não uso de uma das especificações estabelecidas acima o <i>Scrum master</i> <b>deverá recusar o <i>pull request</i></b> a <i>branch master</i> e voltar a <i> branch devel</i> para a última versão estável.
+
+## 4.0 Utilização de _Issues_
+
+<p align="justify">As <i>issues</i> do github serão utilizadas para que haja uma maior rastreabilidade entre os requisitos e a implementação da funcionalidade. Como as <i>issues</i> tem números únicos, os <i>commits</i> podem ser relacionados a uma <a  href="https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software#3-pol%C3%ADticas"><i>issue</i> específica</a>.<p>
