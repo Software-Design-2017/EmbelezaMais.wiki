@@ -1,5 +1,7 @@
 # 1. Introdução
-<p align = "justify">Foram realizados dois Brainstormings com a equipe de desenvolvimento do projeto, o primeiro - realizado por vídeo conferência - foi para validar as principais funcionalidades do Software e o escopo do projeto após a realização do Rich Picture, ao passo que o segundo - realizado pessoalmente - ocorreu para realizar a elicitação das Features, levando em conta os dados adquiridos através do Questionário aplicado ao público alvo. Os resultados deste questionário podem ser encontrados no artefato: [Engenharia de Requisitos](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Engenharia-de-Requisitos).
+<p align = "justify">Foram realizados dois Brainstormings com a equipe de desenvolvimento do projeto, o primeiro - realizado por vídeo conferência - foi para validar as principais funcionalidades do Software e o escopo do projeto após a realização do Rich Picture, ao passo que o segundo - realizado pessoalmente - ocorreu para realizar a elicitação das Features, levando em conta os dados adquiridos através do Questionário aplicado ao público alvo. Os resultados deste questionário podem ser encontrados no artefato: <p>
+
+[Engenharia de Requisitos](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Engenharia-de-Requisitos)
 
 # 2. _Brainstorming_
 
