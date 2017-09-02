@@ -124,6 +124,10 @@
 | Contato com o Estabelecimento | 67 | 57.8% |
 | Avaliação do Estabelecimento | 83 | 71.6% |
 | Serviços Disponíveis | 85 | 73.3% |
+| Agendar Serviço com servidor específico | 4 | 3.45% |
+| Preços dos Serviços | 3 | 2.59% |
+| Avaliação, sugestão e dúvidas | 2 | 1.72% |
+| Atender a Domicílio | 1 | 0.9% |
 
   ### **4.2. Brainstorming**
 
