@@ -1,8 +1,3 @@
-| **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | --- | --- | --- |
-| 02/09/2017 | 1.0 | Inserção dos Requisitos | João Paulo e Igor |
-
----
 
 # Índice
 
@@ -23,7 +18,9 @@
 
 [4. Performance](#4-performance)  
 &nbsp;&nbsp;[4.1. Tempo de Resposta](#41-tempo-de-resposta)  
-&nbsp;&nbsp;[4.2. Integridade](#42-integridade)  
+&nbsp;&nbsp;[4.2. Integridade](#42-integridade)
+
+[5. Referências](#5-referências)  
 
 ---
 ## 1. Usabilidade
@@ -189,3 +186,7 @@
 <th>Impacto</th><td> Alto </td>
 </tr>
 </table>
+
+## 5. Referências
+
+> GLINZ, Martin. A Risk-Based,ValueOriented Approach to Quality Requirements. Software, IEEE, p. 34-41, 2008.
