@@ -98,15 +98,15 @@
 
 <p align = "justify">	Muitos autores e guias defendem que é extremamente necessário definir quem é o perfil do público alvo. A autora Mayhew diz que no momento da análise de requisitos de um projeto é necessário definir o perfil do público alvo, tomando isso e as definições de outros autores e guia foram realizadas duas perguntas para um levantamento de informação para definir o perfil do público alvo.
 
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_2.png)
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_2.jpg)
 
 <p align = "justify">	O que se esperava obter dessa pergunta era qual era a proporção dos gêneros que frequentavam estabelecimentos de beleza. Conforme as respostas obtidas pode se verificar que os gêneros do potencial público alvo que respondeu a pesquisa foi bem proporcional, tanto o gênero masculino quanto o feminino.
 
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_3.png)
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_3.jpg)
 
 <p align = "justify">	Esta segunda pergunta também foi para avaliar a faixa etária público alvo, tinha como objetivo encontrar uma provável faixa etária desse público que foi entrevistado. Os números dessa pergunta mostram que a maior parte dos potenciais clientes estão entre 18 a 25 anos, as outras faixa etárias representam uma parcela menor.
 
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_4.png)
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/quest_4.jpg)
 
 <p align = "justify">	A pergunta acima tinha como objetivo verificar qual era a frequência que os potenciais clientes costumam ir em estabelecimentos de beleza. Através dessa pergunta foi possível verificar que o sistema teria uma certa viabilidade quanto a sua utilização, pois  mais da metade dos usuários que disseram que utilizaria o sistema vão aos estabelecimentos no mínimo uma vez por mês. Esse fato levantado pela pesquisa demonstra que haverá um público que utilizará com uma certa frequência o  sistema.
 
