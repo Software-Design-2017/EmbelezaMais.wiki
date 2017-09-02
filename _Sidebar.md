@@ -12,6 +12,7 @@
  * [_Brainstorming_][Brainstorming]
  * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
  * [Cronograma][Cronograma]
+ * [Folha de Estilo][Folha de Estilo]
 
 ## **Gerenciamento do Projeto**
  * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
@@ -41,6 +42,7 @@
 [Brainstorming]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Brainstorming
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
+[Folha de Estilo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Folha-de-Estilo
 
 [Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Plano de Gerenciamento de Riscos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos
