@@ -52,7 +52,7 @@
 
 <p align = "justify">A fim de disseminar o conhecimento entre todos os membros da equipe, é feito uma reunião diária de no máximo quinze minutos - <i>Daily Scrum</i> - para avaliar o progresso de de cada membro da equipe.
 
-<p align = "justify">Ao final de um <i>Sprint</i>, a equipe apresenta as funcionalidades implementadas em uma <i>Sprint Review Meeting</i>. Finalmente, faz-se uma <i>Sprint Retrospective</i> e a equipe parte para o planejamento do próximo <i>Sprint</i>. Assim reinicia-se o ciclo [2].
+<p align = "justify">Ao final de um <i>Sprint</i>, a equipe apresenta as funcionalidades implementadas em uma <i>Sprint Review Meeting</i>. Finalmente, faz-se uma <i>Sprint Retrospective</i> e a equipe parte para o planejamento do próximo <i>Sprint</i>. Assim reinicia-se o ciclo [2].<p>
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/SCRUM.jpg">
 
@@ -90,7 +90,7 @@
 
 <p align = "justify"> Os níveis propostos pelo SAFe que foram incorporados pela equipe, foram adaptados para se adequar ao tamanho da equipe, já que o SAFe foi construído para, idealmente, gerenciar grandes quantidades de equipes ágeis.
 
-<p align = "justify"> Pode-se dizer que a utilização de aspectos do XP, Kanban e Scrum no processo de desenvolvimento da equipe foi uma influência direta da utilização destes no próprio <i>framework SAFe</i>, enfatizando, com isso, mais um recurso adquirido.
+<p align = "justify"> Pode-se dizer que a utilização de aspectos do XP, Kanban e Scrum no processo de desenvolvimento da equipe foi uma influência direta da utilização destes no próprio <i>framework SAFe</i>, enfatizando, com isso, mais um recurso adquirido. <p>
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/SAFE.jpg">
 
@@ -138,7 +138,7 @@ As base do _eXtreme Programming_ é constituída por doze práticas, são elas:
 
 <p align = "justify"><b>Metáfora</b> - é uma forma de todos os envolvidos entendam a arquitetura do projeto, isto é, todos entenderem como o sistema funciona como um todo
 
-<p align = "justify">Nota-se que grande parte das práticas do XP tem como objetivo mais significativo a melhoria do exercício da programação, porém não se limita apenas a essas tarefas e engloba todo o processo do projeto.
+<p align = "justify">Nota-se que grande parte das práticas do XP tem como objetivo mais significativo a melhoria do exercício da programação, porém não se limita apenas a essas tarefas e engloba todo o processo do projeto.<p>
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/XP.jpg">
 
@@ -183,7 +183,7 @@ As base do _eXtreme Programming_ é constituída por doze práticas, são elas:
 - Iniciação: Foco no escopo do projeto
 - Elaboração: Foco na arquitetura do projeto
 - Construção: Foco no desenvolvimento do projeto
-- Transição: Foco na implantação do projeto
+- Transição: Foco na implantação do projeto<p>
 
 <img src="https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/RUP.jpg">
 
