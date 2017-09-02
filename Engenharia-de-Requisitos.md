@@ -127,7 +127,7 @@
 
   ### **4.2. Brainstorming**
 
-<p align = "justify">	Informações sobre a aplicação desta técnica podem ser encontrados no Artefato [Brainstorming](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Brainstorming), bem como os resultados podem ser vistos nas [Features](Link do Artefato), nas quais estão indicadas a partir de qual técnica foram derivadas - somente Brainstorm, somente Questionário ou ambos -.
+Informações sobre a aplicação desta técnica podem ser encontrados no Artefato [Brainstorming](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Brainstorming), bem como os resultados podem ser vistos nas [Features](Link do Artefato), nas quais estão indicadas a partir de qual técnica foram derivadas - somente Brainstorm, somente Questionário ou ambos -.
 
 # **5. Referências**
 
