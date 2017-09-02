@@ -1,7 +1,6 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 19/08/2017 | 1.0 | Introdução | Allan |
-| 19/08/2017 | 2.0 | Posicionamento | Allan,Ronyell Henrique, Igor |
+| 02/09/2017 | 1.0 | Inserção dos Requisitos | João Paulo e Igor |
 
 ---
 
