@@ -50,10 +50,14 @@
 
   ### **3.1. Diagrama de Pacotes**
 
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/diagrama_de_pacotes.png)
+
   ### **3.1. Diagrama de Sequências**
 
 # **4. Visão de Implementação**
 
   ### **4.1. Diagrama de Classes**
+
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/diagrama_de_classes.png)
 
 # **5. Referências**
