@@ -1,1 +1,1 @@
-.
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/NFR.png)
