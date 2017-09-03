@@ -15,6 +15,7 @@
  * [Requisitos de Qualidade][Requisitos de Qualidade]
    * [NFR][NFR]
  * [Folha de Estilo][Folha de Estilo]
+ * [Planilha de _Features_][Planilha de _Features_]
 
 ## **Gerenciamento do Projeto**
  * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
@@ -47,6 +48,7 @@
 [Requisitos de Qualidade]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Requisitos-de-Qualidade
 [NFR]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/NFR
 [Folha de Estilo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Folha-de-Estilo
+[Planilha de _Features_]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planilha-das-Features
 
 [Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Plano de Gerenciamento de Riscos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos
