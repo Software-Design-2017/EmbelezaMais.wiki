@@ -70,7 +70,20 @@
 * Requisito não-decidido
 * Requisito recusado
 
-<p align = "justify">	Levando em conta os benefícios trazidos pelo NFR quando usado em um projeto, o grupo optou por utilizar os conceitos trazidos pelo NFR para o auxílio do controle dos requisitos de qualidade.
+<p align = "justify">	Levando em conta os benefícios trazidos pelo NFR quando usado em um projeto, o grupo optou por utilizar os conceitos trazidos pelo NFR para o auxílio no controle dos requisitos de qualidade. A elicitação inicial destes foi documentada no artefato [Requisitos de Qualidade](https://github.com/Software-Design-2017/EmbelezaMais/wiki/Requisitos-de-Qualidade) e descritos da seguinte forma:
+
+<table>
+<tr>
+<th>Identificação</th><td> RQXX[Nome Significativo] </td>
+</tr>
+<tr>
+<th>Descrição</th><td> [Descrição necessária para o entendimento do Requisito de Qualidade em questão] </td>
+</tr>
+<tr>
+<th>Impacto</th><td> [Impacto de aplicação ou não aplicação no projeto. Classificado em: Alto, Médio ou Baixo] </td>
+</tr>
+</table> 
+
 
 # **3. Rastreabilidade**
 
