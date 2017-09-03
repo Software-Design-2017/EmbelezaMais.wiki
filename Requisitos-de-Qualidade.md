@@ -4,7 +4,7 @@
 [1. Usabilidade](#1-usabilidade)  
 &nbsp;&nbsp;[1.1. Feedbacks do Sistema](#11-objetivos)  
 &nbsp;&nbsp;[1.2. Interface do Sistema](#12-escopo)  
-&nbsp;&nbsp;[1.3. Facilidade ds Uso](#13-visão-geral-do-documento)
+&nbsp;&nbsp;[1.3. Facilidade de Uso](#13-visão-geral-do-documento)
   
 [2. Segurança](#2-segurança)  
 &nbsp;&nbsp;[2.1. Privacidade](#21-privacidade)  
