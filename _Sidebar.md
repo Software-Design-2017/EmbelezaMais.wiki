@@ -13,6 +13,7 @@
  * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
  * [Cronograma][Cronograma]
  * [Requisitos de Qualidade][Requisitos de Qualidade]
+   * [NFR][NFR]
  * [Folha de Estilo][Folha de Estilo]
 
 ## **Gerenciamento do Projeto**
@@ -44,6 +45,7 @@
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
 [Requisitos de Qualidade]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Requisitos-de-Qualidade
+[NFR]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/NFR
 [Folha de Estilo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Folha-de-Estilo
 
 [Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
