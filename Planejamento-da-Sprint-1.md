@@ -175,7 +175,7 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 **Responsáveis**: João Paulo e Allan Jefrey   
 
 ----------
-**TS01** - Eu, como desenvolvedor, desejo configurar ferramentas de controle do código para controlar e monitorar o desenvolvimento da aplicação.
+**TS02** - Eu, como desenvolvedor, desejo configurar ferramentas de controle do código para controlar e monitorar o desenvolvimento da aplicação.
 
 **Critérios de Aceitação**:  
 
