@@ -16,7 +16,7 @@
    * [NFR][NFR]
  * [Folha de Estilo][Folha de Estilo]
  * [Planilha de _Features_][Planilha de _Features_]
- * [Planilha de Histórias de Usuário][Planilha de Histórias de Usuário]
+ * [Planilha de Histórias][Planilha de Histórias de Usuário]
 
 ## **Gerenciamento do Projeto**
  * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
