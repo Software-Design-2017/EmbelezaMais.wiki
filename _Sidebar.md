@@ -56,5 +56,5 @@
 
 [Planejamento da Release]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Release
 
-[Sprint Planning 1]:https://
+[Sprint Planning 1]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-1
 [Sprint Results 1]:https://
