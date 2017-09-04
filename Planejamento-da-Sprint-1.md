@@ -160,3 +160,34 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 **Responsáveis**: Thiago Nogueira e Igor Gabriel   
 
 ----------
+**TS01** - Eu, como desenvolvedor, desejo excluir aplicar layout no projeto para padronizar o estilo da aplicação.
+
+**Critérios de Aceitação**:  
+
+ - Definir padrão
+
+ - Criar template básico para o site
+
+ - Modularizar template
+
+**Pontos**: 2 
+
+**Responsáveis**: João Paulo e Allan Jefrey   
+
+----------
+**TS01** - Eu, como desenvolvedor, desejo configurar ferramentas de controle do código para controlar e monitorar o desenvolvimento da aplicação.
+
+**Critérios de Aceitação**:  
+
+ - Reconfigurar CircleCI
+
+ - Configurar deploy contínuo
+
+ - Configurar ferramenta de testes (Coverrals)
+
+ - Configurar ferramenta de análise estática
+
+**Pontos**: 2 
+
+**Responsáveis**: Ronyell Henrique
+----------
