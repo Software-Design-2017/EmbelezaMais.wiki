@@ -6,7 +6,7 @@
 | 19/08/2017 | 2.0 | Representação da Arquitetura | João Paulo |
 | 19/08/2017 | 3.0 | Versão inicial do Diagrama de Pacotes | João Paulo |
 | 19/08/2017 | 4.0 | Versão inicial do Diagrama de Arquitetura | Ronyell |
-
+| 03/09/2017 | 5.0 | Atualização do diagrama de classes | Ronyell |
 
 # Índice
 [1. Introdução](#1-introdução)  
