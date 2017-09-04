@@ -20,6 +20,7 @@
 [3. Planejamento das Histórias](#3-planejamento-das-histórias)
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
+-------
 
 ## 1. Papéis
 
@@ -35,3 +36,53 @@ Foi constatado a dependência entre _features_, nesse contexto. Foram priorizada
 Além das histórias de usuário, foram alocadas duas histórias técnicas, essas são importantes para o decorrer do projeto. Essas são responsáveis por definição e aplicação de _layout_ para que ocorra a padronização _design_ do sistema, e pela configuração das ferramentas de controle de código.
 
 ## 4. Histórias da _Sprint_
+----------
+
+**US01** - Eu, como cliente, desejo me registrar para usufruir das funcionalidades do Embeleza+.  
+
+**Critérios de Aceitação**:  
+- Criar página de registro, recebendo email, senha e nome.
+
+- Validar os campos do registro.
+
+- Verificar se o usuário já existe.
+
+- Enviar confirmação de cadastro pelo email.
+
+**Pontos**: 3 
+**Responsáveis**: Marcelo Augusto e Hugo Alves   
+
+----------
+
+
+**US02** - Eu, como cliente, desejo editar meu perfil para atualizar meus dados.  
+
+**Critérios de Aceitação**:  
+- Criar página de edição de dados.
+
+- Mostrar os dados pessoais na tela (pré-carregar os dados do banco).
+
+- Dados que podem ser editados : email, senha e nome.
+
+- Validar os campos da edição.
+
+**Pontos**: 2 
+**Responsáveis**: Marcelo Augusto e Hugo Alves   
+
+----------
+
+**US03** - Eu, como cliente, desejo excluir meu perfil para me desvincular da aplicação..  
+
+**Critérios de Aceitação**:  
+ - Mostrar o botão para deletar conta
+
+ - Mensagem informando se o usuário deseja deletar sua conta
+
+ - Pedir senha para confirmar deleção da conta
+
+ - Deletar conta
+
+**Pontos**: 1 
+**Responsáveis**: Marcelo Augusto e Hugo Alves   
+
+----------
