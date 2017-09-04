@@ -28,3 +28,7 @@
 ## 2. Pareamento
 
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/Pareamento01.png)
+
+## 3. Planejamento das Histórias  
+
+## 4. Histórias da _Sprint_
