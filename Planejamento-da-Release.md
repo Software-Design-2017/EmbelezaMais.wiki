@@ -1,10 +1,18 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:-----:|:-----:|:----------:|:-----:|
+| 03/09/2017 | 0.1 | Introdução, Planejamento e Product Backlog | Ronyell Henrique |
+| 03/09/2017 | 1.1 | Quadros, Sprints  e Backlog| Ronyell Henrique |
+
 ## Sumário
 
 [1. Introdução](#1-introdução)  
 [2. Planejamento](#2-planejamento)  
 [3. Product Backlog](#4-product-backlog)  
-[4. Organização das histórias de usuário no repositório](#4-Organização-das-histórias-de-usuário-no-repositório)  
+[4. _Sprints_ e _Backlog_](#4-sprints-e-backlog)  
 [5. Quadro de conhecimento](#5-quadro-de-conhecimento)
+[6. Quadro de Pareamento](#5-quadro-de-pareamento)
 
 ## 1. Introdução
 
@@ -31,5 +39,5 @@ A ferramenta de ZenHub será utilizada para que haja a organização no desenvol
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/QuadroInicial.png)
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/LegendaConhecimento.png)
 
-## 5. Quadro de Pareamento
+## 6. Quadro de Pareamento
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Pareamento.png)
