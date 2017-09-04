@@ -190,4 +190,5 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 **Pontos**: 2 
 
 **Responsáveis**: Ronyell Henrique
+
 ----------
