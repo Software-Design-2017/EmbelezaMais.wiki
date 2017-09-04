@@ -30,5 +30,8 @@
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/Pareamento01.png)
 
 ## 3. Planejamento das Histórias  
+Foi constatado a dependência entre _features_, nesse contexto. Foram priorizadas duas _features_: Manter Cliente e Manter Usuário. Dessa forma, as histórias planejadas derivaram dessas duas _features_. 
+
+Além das histórias de usuário, foram alocadas duas histórias técnicas, essas são importantes para o decorrer do projeto. Essas são responsáveis por definição e aplicação de _layout_ para que ocorra a padronização _design_ do sistema, e pela configuração das ferramentas de controle de código.
 
 ## 4. Histórias da _Sprint_
