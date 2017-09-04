@@ -123,3 +123,40 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 **Responsáveis**: Thiago Nogueira e Igor Gabriel   
 
 ----------
+
+**US06** - Eu, como responsável pelo estabelecimento, desejo editar os dados do estabelecimento para atualizar os dados do estabelecimento.  
+
+**Critérios de Aceitação**:  
+
+- Criar página de edição de dados.
+
+- Mostrar os dados do estabelecimento na tela (pré-carregar os dados do banco).
+
+- Dados que podem ser editados : email, senha, nome, horário de funcionamento, formas de pagamento, localização, imagem(ns),etc. (Olhar diagrama de classes).
+
+- Validar os campos da edição.
+
+
+**Pontos**: 2 
+
+**Responsáveis**: Thiago Nogueira e Igor Gabriel   
+
+----------
+
+**US07** - Eu, como responsável pelo estabelecimento, desejo excluir o perfil do estabelecimento para desvincular o estabelecimento da aplicação..  
+
+**Critérios de Aceitação**:  
+
+ - Mostrar o botão para deletar conta
+
+ - Mensagem informando se o usuário deseja deletar sua conta
+
+ - Pedir senha para confirmar deleção da conta
+
+ - Deletar conta
+
+**Pontos**: 1 
+
+**Responsáveis**: Thiago Nogueira e Igor Gabriel   
+
+----------
