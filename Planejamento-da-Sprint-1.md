@@ -13,6 +13,7 @@
 **Pontos Totais**: 18
 
 -------
+
 [1. Papéis](#1-papéis)
 
 [2. Pareamento](#2-pareamento)
@@ -20,6 +21,7 @@
 [3. Planejamento das Histórias](#3-planejamento-das-histórias)
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
+
 -------
 
 ## 1. Papéis
