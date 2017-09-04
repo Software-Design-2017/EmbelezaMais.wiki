@@ -16,6 +16,7 @@
    * [NFR][NFR]
  * [Folha de Estilo][Folha de Estilo]
  * [Planilha de _Features_][Planilha de _Features_]
+ * [Planilha de Histórias de Usuário][Planilha de Histórias de Usuário]
 
 ## **Gerenciamento do Projeto**
  * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
@@ -49,6 +50,7 @@
 [NFR]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/NFR
 [Folha de Estilo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Folha-de-Estilo
 [Planilha de _Features_]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planilha-das-Features
+[Planilha de Histórias de Usuário]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planilha-de-User-Stories
 
 [Plano de Gerenciamento de Projeto]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-do-Projeto
 [Plano de Gerenciamento de Riscos]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Plano-de-Gerenciamento-de-Riscos
