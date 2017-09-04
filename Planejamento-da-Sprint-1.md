@@ -25,6 +25,6 @@
 
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/ScrumMaster.png)
 
-## 2. Paremento
+## 2. Pareamento
 
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/Pareamento01.png)
