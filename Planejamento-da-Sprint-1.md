@@ -17,7 +17,7 @@
 
 [2. Pareamento](#2-pareamento)
 
-[3. Planejamento das Histórias](#3-planejamento-das-historias)
+[3. Planejamento das Histórias](#3-planejamento-das-histórias)
 
 [4. Histórias da _Sprint_](#4-histórias-da-sprint)
 
