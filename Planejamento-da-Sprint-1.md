@@ -50,6 +50,7 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 - Enviar confirmação de cadastro pelo email.
 
 **Pontos**: 3 
+
 **Responsáveis**: Marcelo Augusto e Hugo Alves   
 
 ----------
@@ -67,6 +68,7 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 - Validar os campos da edição.
 
 **Pontos**: 2 
+
 **Responsáveis**: Marcelo Augusto e Hugo Alves   
 
 ----------
@@ -83,6 +85,41 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
  - Deletar conta
 
 **Pontos**: 1 
+
 **Responsáveis**: Marcelo Augusto e Hugo Alves   
+
+----------
+
+**US03** - Eu, como responsável pelo estabelecimento, desejo excluir meu perfil para me desvincular da aplicação..  
+
+**Critérios de Aceitação**:  
+ - Mostrar o botão para deletar conta
+
+ - Mensagem informando se o usuário deseja deletar sua conta
+
+ - Pedir senha para confirmar deleção da conta
+
+ - Deletar conta
+
+**Pontos**: 1 
+
+**Responsáveis**: Marcelo Augusto e Hugo Alves   
+
+----------
+
+**US05** - Eu, como responsável pelo estabelecimento, desejo registrar o estabelecimento para usufruir das funcionalidades do Embeleza+.  
+
+**Critérios de Aceitação**:  
+- Criar página de registro, recebendo email, senha, nome, horário de funcionamento, formas de pagamento, localização, imagem(ns),etc. (Olhar diagrama de classes)
+
+- Validar os campos do registro.
+
+- Verificar se o estabelecimento já existe.
+
+- Enviar confirmação de cadastro pelo email.
+
+**Pontos**: 5 
+
+**Responsáveis**: Thiago Nogueira e Igor Gabriel   
 
 ----------
