@@ -183,7 +183,7 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 
  - Configurar deploy contínuo
 
- - Configurar ferramenta de testes (Coverrals)
+ - Configurar ferramenta de testes (Coveralls)
 
  - Configurar ferramenta de análise estática
 
