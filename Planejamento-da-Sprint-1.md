@@ -92,23 +92,6 @@ Além das histórias de usuário, foram alocadas duas histórias técnicas, essa
 
 ----------
 
-**US03** - Eu, como responsável pelo estabelecimento, desejo excluir meu perfil para me desvincular da aplicação..  
-
-**Critérios de Aceitação**:  
- - Mostrar o botão para deletar conta
-
- - Mensagem informando se o usuário deseja deletar sua conta
-
- - Pedir senha para confirmar deleção da conta
-
- - Deletar conta
-
-**Pontos**: 1 
-
-**Responsáveis**: Marcelo Augusto e Hugo Alves   
-
-----------
-
 **US05** - Eu, como responsável pelo estabelecimento, desejo registrar o estabelecimento para usufruir das funcionalidades do Embeleza+.  
 
 **Critérios de Aceitação**:  
