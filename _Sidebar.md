@@ -32,6 +32,10 @@
  * [Planejamento][Sprint Planning 1]
  * [Resultados][Sprint Results 1]
 
+### **_Sprint 2_**
+ * [Planejamento][Sprint Planning 2]
+ * [Resultados][Sprint Results 2]
+
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [26/08 - _Features_]:https://
 
@@ -60,3 +64,6 @@
 
 [Sprint Planning 1]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-1
 [Sprint Results 1]:https://
+
+[Sprint Planning 2]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-2
+[Sprint Results 2]:https://
