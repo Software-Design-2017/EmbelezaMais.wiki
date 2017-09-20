@@ -42,3 +42,183 @@ Contudo, a _sprint_ passada deixou quatro histórias de dívida técnica, que s�
 
 
 ## 4. Histórias da _Sprint_
+----------
+
+**US02** - Eu, como cliente, desejo editar meu perfil para atualizar meus dados.  
+
+**Critérios de Aceitação**:  
+- Criar página de edição de dados.
+- Mostrar os dados pessoais na tela (pré-carregar os dados do banco).
+- Dados que podem ser editados : email, senha e nome.
+- Validar os campos da edição. 
+
+**Pontos**: 2
+
+**Responsável**: Hugo Alves  
+
+----------
+
+**US03** - Eu, como cliente, desejo excluir meu perfil para me desvincular da aplicação.  
+
+**Critérios de Aceitação**:  
+- Mostrar o botão para deletar conta
+- Mensagem informando se o usuário deseja deletar sua conta
+- Pedir senha para confirmar deleção da conta
+- Deletar conta
+
+**Pontos**: 1
+
+**Responsável**: Marcelo Augusto   
+
+----------
+
+**US06** - Eu, como responsável pelo estabelecimento, desejo editar os dados do estabelecimento para atualizar os dados do estabelecimento.  
+
+**Critérios de Aceitação**:  
+- Criar página de edição de dados.
+- Mostrar os dados do estabelecimento na tela (pré-carregar os dados do banco).
+- Dados que podem ser editados : email, senha, nome, horário de funcionamento, formas de pagamento, localização, imagem(ns),etc. (Olhar diagrama de classes).
+- Validar os campos da edição.
+
+**Pontos**: 2
+
+**Responsável**: Igor Gabriel
+
+----------
+
+**US07** - Eu, como responsável pelo estabelecimento, desejo excluir o perfil do estabelecimento para desvincular o estabelecimento da aplicação.  
+
+**Critérios de Aceitação**:  
+- Mostrar o botão para deletar conta
+- Mensagem informando se o usuário deseja deletar sua conta
+- Pedir senha para confirmar deleção da conta
+- Deletar conta
+
+**Pontos**: 1
+
+**Responsável**: Thiago Nogueira    
+
+----------
+
+**US10** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 2
+
+**Responsável**: Ronyell Henrique    
+
+----------
+
+**US11** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 2
+
+**Responsável**: Thiago Nogueira    
+
+----------
+
+**US12** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 1  
+
+**Responsável**: Thiago Nogueira    
+
+----------
+
+**US13** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 1 
+
+**Responsável**: Ronyell Henrique   
+
+----------
+
+**US15** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 2 
+
+**Responsável**: Marcelo Augusto    
+
+----------
+
+**US16** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 2
+
+**Responsável**: Igor Gabriel    
+
+----------
+
+**US17** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 1 
+
+**Responsável**: Igor Gabriel   
+
+----------
+
+**US18** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 1 
+
+**Responsável**: Marcelo Augusto   
+
+----------
+
+**US20** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 3  
+
+**Responsável**: João Paulo   
+
+----------
+
+**US21** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+**Pontos**: 3 
+
+**Responsável**: Ronyell Henrique   
+
+----------
+
+**TS03** - Eu, como , desejo .  
+
+**Critérios de Aceitação**:  
+- 
+
+
+**Pontos**: 8 
+
+**Responsável**: Allan Jefrey    
+
+----------
+
