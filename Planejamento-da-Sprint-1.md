@@ -2,9 +2,9 @@
 
 **Data de Início**: 03/09/2017
 
-**Data de Término**: 09/09/2017
+**Data de Término**: 16/09/2017
 
-**Duração**: Sete Dias (Uma Semana)
+**Duração**: Quatorze Dias (Duas Semanas)
 
 **Pontos Planejados**: 18
 
