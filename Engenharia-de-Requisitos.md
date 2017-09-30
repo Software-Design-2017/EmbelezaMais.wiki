@@ -13,7 +13,7 @@
 [1. Introdução](#1-introdução)     
 [2. Tipos de Requisitos](#2-tipos-de-requisitos)   
 &nbsp;&nbsp;[2.1. Features](#21-features)  
-&nbsp;&nbsp;[2.2. Histórias de Usuário](#22-histórias-de-usuário)  
+&nbsp;&nbsp;[2.2. Histórias de Usuário / Histórias Técnicas](#22-hist%C3%B3rias-de-usu%C3%A1rio--hist%C3%B3rias-t%C3%A9cnicas)  
 &nbsp;&nbsp;[2.3. Requisitos de Qualidade](#23-requisitos-de-qualidade)  
 [3. Rastreabilidade](#3-rastreabilidade)  
 [4. Elicitação de Requisitos](#4-elicitação-de-requisitos)  
@@ -48,13 +48,15 @@
 | --- | --- | --- |
 | FExx[Nome Significativo] | [Frase curta dando o nome e um contexto] | [Benefício mensurável proposto para o usuário final ou empresa] |
 
-  ### **2.2. Histórias de Usuário**
+  ### **2.2. Histórias de Usuário / Histórias Técnicas**
 
-<p align = "justify">	As histórias são descrições curtas de uma pequena peça de funcionalidade desejada, escrita na linguagem do usuário. As histórias implementam pequenas fatias de funcionalidades do sistema dimensionadas para que possam ser completadas pela equipe ágil em uma única iteração (Sprint). O SAFe recomenda a utilização da Voz de Usuário para a escrita das histórias, já que estas são voltadas para o próprio usuário e não ao sistema em sí. Dessa forma, as histórias serão descritas da seguinte forma:
+<p align = "justify"> As histórias são descrições curtas de uma pequena peça de funcionalidade desejada, escrita na linguagem do usuário. As histórias implementam pequenas fatias de funcionalidades do sistema dimensionadas para que possam ser completadas pela equipe ágil em uma única iteração (Sprint). 
+
+<p align = "justify"> O SAFe recomenda a utilização da Voz de Usuário para a escrita das histórias, já que estas são voltadas para o próprio usuário e não ao sistema em si. Contudo, as Histórias Técnicas não são necessariamente voltadas ao usuário, de modo que a Voz de Usuário será usada para estas na visão do Desenvolvedor, que deseja realizar alguma atividade relacionada ao sistema. Dessa forma, as histórias de usuário e as histórias técnicas serão descritas da seguinte forma:
 
 | **Nome da História** | **Eu, como...** | **desejo...** | **para...** |
 | --- | --- | --- | --- |
-| USxx[Atividade] | [Papel do Usuário] | [Atividade] | [Valor de Negócio] |
+| USxx[Atividade] | [Papel] | [Atividade] | [Valor de Negócio] |
 
   ### **2.3. Requisitos de Qualidade**
 
