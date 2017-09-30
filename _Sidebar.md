@@ -1,40 +1,44 @@
-<h1 align="center">Embeleza Mais</h1>
+<h1 align="center">:scissors: Embeleza+</h1>
 
-## **Artefatos**
- * [Termo de abertura][Termo Abertura]
- * [Documento de Visão][Documento de Visão]
- * [Documento de Arquitetura][Documento de Arquitetura]
- * [Engenharia de Requisitos][Engenharia de Requisitos]
- * [Abordagem][Abordagem]
- * [Modelagem do Processo][Modelagem do Processo]
- * [Quadro 5W1H][Quadro 5W1H]
- * [Rich Picture][Rich Picture]
- * [_Brainstorming_][Brainstorming]
- * [Protótipo de Baixa Fidelidade][Protótipo de Baixa Fidelidade]
- * [Cronograma][Cronograma]
- * [Requisitos de Qualidade][Requisitos de Qualidade]
-   * [NFR][NFR]
- * [Folha de Estilo][Folha de Estilo]
- * [Planilha de _Features_][Planilha de _Features_]
- * [Planilha de Histórias][Planilha de Histórias de Usuário]
+## **:paperclip: Artefatos**
+ * [:page_facing_up: Termo de abertura][Termo Abertura]
+ * [:page_facing_up: Documento de Visão][Documento de Visão]
+ * [:page_facing_up: Documento de Arquitetura][Documento de Arquitetura]
+ * [:page_facing_up: Engenharia de Requisitos][Engenharia de Requisitos]
+    * [:clipboard: Quadro 5W1H][Quadro 5W1H]
+    * [:clipboard: Rich Picture][Rich Picture]
+    * [:clipboard: _Brainstorming_][Brainstorming]
+ * [:page_facing_up: Abordagem][Abordagem]
+ * [:page_facing_up: Modelagem do Processo][Modelagem do Processo]
+ * [:calendar: Cronograma][Cronograma]
+ * [:page_with_curl: Folha de Estilo][Folha de Estilo]
 
-## **Gerenciamento do Projeto**
- * [Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
- * [Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
- * [Plano de Gerenciamento de Configuração de _Software_][GCS]
+## **:computer: Requisitos**
+ * [:bookmark_tabs: Planilha de _Features_][Planilha de _Features_]
+ * [:bookmark_tabs: Planilha de Histórias][Planilha de Histórias de Usuário]
+ * [:bookmark_tabs: Requisitos de Qualidade][Requisitos de Qualidade]
+   * [:bar_chart: NFR][NFR]
 
+## **:chart_with_upwards_trend: Gerenciamento do Projeto**
+ * [:page_facing_up: Plano de Gerenciamento de Projeto][Plano de Gerenciamento de Projeto]
+ * [:page_facing_up: Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
+ * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_][GCS]
 
-## **Release**
-
- * [Planejamento da _Release_][Planejamento da Release]
+## **:arrows_counterclockwise: Release**
+ * [:page_facing_up: Planejamento da _Release_][Planejamento da Release]
  
-### **_Sprint 1_**
- * [Planejamento][Sprint Planning 1]
- * [Resultados][Sprint Results 1]
+### **:white_check_mark: _Sprint 1_**
+ * [:pencil2: Planejamento][Sprint Planning 1]
+ * [:pushpin: Resultados][Sprint Results 1]
 
-### **_Sprint 2_**
- * [Planejamento][Sprint Planning 2]
- * [Resultados][Sprint Results 2]
+### **:white_check_mark: _Sprint 2_**
+ * [:pencil2: Planejamento][Sprint Planning 2]
+ * [:pushpin: Resultados][Sprint Results 2]
+
+### **:up: _Sprint 3_**
+ * [:pencil2: Planejamento][Sprint Planning 3]
+ * [:pushpin: Resultados][Sprint Results 3]
+
 
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [26/08 - _Features_]:https://
@@ -67,3 +71,6 @@
 
 [Sprint Planning 2]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-2
 [Sprint Results 2]:https://
+
+[Sprint Planning 3]:https://
+[Sprint Results 3]:https://
