@@ -72,5 +72,5 @@
 [Sprint Planning 2]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-2
 [Sprint Results 2]:https://
 
-[Sprint Planning 3]:https://
+[Sprint Planning 3]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-3
 [Sprint Results 3]:https://
