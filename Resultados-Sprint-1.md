@@ -22,7 +22,7 @@
 |US07 - Excluir Estabelecimento|Incompleto|
 |TS01 - Aplicar Layout|Completo|
 |TS02 - Configurar Ferramentas|Completo|
-|**Completed Points:** | 12 |
+|**Pontos Concluidos:** | 12 |
 
 # 2. _Velocity_
 
