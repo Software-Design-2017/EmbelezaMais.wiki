@@ -14,8 +14,14 @@
 
 # 2. _Velocity_
 
+![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/velocitysprint01.png)
+
 # 3. Retrospectiva
 
+![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/retrospectivasprint01.png)
+
 # 4. Quadro de Conhecimento
+
+![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/knowledgesprint01.png)
 
 # 5. Análise do _Scrum Master_
