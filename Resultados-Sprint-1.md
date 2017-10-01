@@ -37,3 +37,9 @@
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/knowledgesprint01.png)
 
 # 5. Análise do _Scrum Master_
+
+Algumas histórias não foram entregues pelo fato de que no período da _sprint_ o time estar muito atarefado com outras disciplinas. Além disso, alguns membros se mostraram com dificuldades na tecnologia usada. 
+
+A dificuldade de encontrar horário em comum com a dupla de pareamento também foi fundamental para que algumas histórias não fossem entregues.
+
+A não entrega das tarefas pode dificultar o desenvolvimento das tarefas a seguir, uma vez que as histórias priorizadas para essa _sprint_ são base para o restante do _software_. As histórias que não foram concluídas serão replanejadas para as próximas _sprints_.
