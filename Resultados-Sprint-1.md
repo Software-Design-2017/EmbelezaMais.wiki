@@ -12,6 +12,18 @@
 
 # 1. Fechamento da _Sprint_
 
+| História Planejada       | Status | 
+|------------|--------|
+|US01 - Registrar Cliente| Completo |
+|US02 - Editar Cliente|Incompleto|
+|US03 - Excluir Cliente|Incompleto|
+|US05 - Registrar Estabelecimento|Completo|
+|US06 - Editar Estabelecimento|Incompleto|
+|US07 - Excluir Estabelecimento|Incompleto|
+|TS01 - Aplicar Layout|Completo|
+|TS02 - Configurar Ferramentas|Completo|
+|**Completed Points:** | 12 |
+
 # 2. _Velocity_
 
 ![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/velocitysprint01.png)
