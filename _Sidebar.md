@@ -24,6 +24,10 @@
  * [:page_facing_up: Plano de Gerenciamento de Riscos][Plano de Gerenciamento de Riscos]
  * [:page_facing_up: Plano de Gerenciamento de Configuração de _Software_][GCS]
 
+## **:dart: Padrões de Projeto**
+ * [:page_facing_up: GRASPs][GRASPs]
+ * [:page_facing_up: GoFs][GoFs]
+
 ## **:arrows_counterclockwise: Release**
  * [:page_facing_up: Planejamento da _Release_][Planejamento da Release]
  
@@ -74,3 +78,6 @@
 
 [Sprint Planning 3]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-3
 [Sprint Results 3]:https://
+
+[GRASPs]:https://
+[GoFs]:https://
