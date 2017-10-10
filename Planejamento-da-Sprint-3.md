@@ -4,11 +4,11 @@
 
 **Data de Término**: 07/10/2017
 
-**Duração**: Sete Dias (Uma Semana)
+**Duração**: Quatorze dias (Duas Semanas)
 
-**Pontos Planejados**: 38
+**Pontos Planejados**: 17
 
-**Pontos Adicionados**: 0
+**Pontos Adicionados**: 21
 
 **Pontos Totais**: 38
 
