@@ -57,7 +57,7 @@ O restante das histórias priorizadas deram-se visando o fechamento de um escopo
 
 ----------
 
-**US27** Eu, como cliente, desejo filtrar estabelecimento por gênero alvo para encontrar um estabelecimento com o gênero alvo desejado.
+**US27** - Eu, como cliente, desejo filtrar estabelecimento por gênero alvo para encontrar um estabelecimento com o gênero alvo desejado.
 
 **Critérios de Aceitação**:  
 - Aplicar padrão de projeto _composite_.
@@ -83,7 +83,7 @@ O restante das histórias priorizadas deram-se visando o fechamento de um escopo
 
 ----------
 
-**US29** Eu, como, cliente desejo filtrar estabelecimento pelo nome para encontrar um estabelecimento específico com o nome desejado.
+**US29** - Eu, como, cliente desejo filtrar estabelecimento pelo nome para encontrar um estabelecimento específico com o nome desejado.
 
 **Critérios de Aceitação**:  
 - Aplicar padrão de projeto _composite_.
@@ -96,7 +96,7 @@ O restante das histórias priorizadas deram-se visando o fechamento de um escopo
 
 ----------
 
-**US30** Eu, como, cliente desejo agendar um serviço para usufruir deste em um estabelecimento sem preocupações com filas e esperas.
+**US30** - Eu, como, cliente desejo agendar um serviço para usufruir deste em um estabelecimento sem preocupações com filas e esperas.
 
 **Critérios de Aceitação**:  
 - Somente cliente logado pode fazer agendamento.
@@ -111,7 +111,7 @@ O restante das histórias priorizadas deram-se visando o fechamento de um escopo
 
 ----------
 
-**US31** Eu, como, cliente desejo acessar meus serviços agendados para saber quais destes foram marcados recentemente.
+**US31** - Eu, como, cliente desejo acessar meus serviços agendados para saber quais destes foram marcados recentemente.
 
 **Critérios de Aceitação**:  
 - Criar tela pra ver os agendamentos efetuados.
