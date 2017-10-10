@@ -36,7 +36,7 @@ Assim como na _Sprint 2_, não haverá pareamento entre os membros, porém em al
 ## 3. Planejamento das Histórias  
 Para essa _sprint_ foram priorizadas duas novas _features_: Filtrar Estabelecimento e Manter Promoção. Deste modo, cinco histórias foram derivadas dessas _features_  
 
-Contudo, a _sprint_ passada deixou oito histórias de dívida técnica, que são as US02, US06, US11, US15, US16, US17, US18 e a TS03, que serão realizadas nessa _sprint_. Apenas uma história técnica foi priorizada para essa _sprint_, que é de filtrar estabelecimento por localização, além da divida da _sprint_ passada.
+Contudo, a _sprint_ passada deixou oito histórias de dívida técnica, que são as US02, US06, US11, US15, US16, US17, US18 e a TS03, que serão realizadas nessa _sprint_. Apenas uma história técnica foi priorizada para essa _sprint_, que é de Integrar as páginas da aplicação, além da divida da _sprint_ passada.
 
 
 ## 4. Histórias da _Sprint_
