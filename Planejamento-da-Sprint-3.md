@@ -2,7 +2,7 @@
 
 **Data de Início**: 24/09/2017
 
-**Data de Término**: 30/09/2017
+**Data de Término**: 07/10/2017
 
 **Duração**: Sete Dias (Uma Semana)
 
