@@ -80,7 +80,7 @@
 [Sprint Results 2]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-2
 
 [Sprint Planning 3]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-3
-[Sprint Results 3]:https://
+[Sprint Results 3]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-3
 
 [Sprint Planning 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-4
 [Sprint Results 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-4
