@@ -26,7 +26,7 @@
 
 ## 1. Papéis
 
-![Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprin3/ScrumMaster3.png)
+![Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint3/ScrumMaster3.png)
 
 ## 2. Pareamento 
 

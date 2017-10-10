@@ -32,7 +32,7 @@
 
 # 2. _Velocity_
 
-![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint2/velocitysprint02.png)
+![Remotos](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint2/Velocity2.png)
 
 # 3. Retrospectiva
 
