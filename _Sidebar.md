@@ -39,10 +39,13 @@
  * [:pencil2: Planejamento][Sprint Planning 2]
  * [:pushpin: Resultados][Sprint Results 2]
 
-### **:up: _Sprint 3_**
+### **:white_check_mark: _Sprint 3_**
  * [:pencil2: Planejamento][Sprint Planning 3]
  * [:pushpin: Resultados][Sprint Results 3]
 
+### **:up: _Sprint 4_**
+ * [:pencil2: Planejamento][Sprint Planning 4]
+ * [:pushpin: Resultados][Sprint Results 4]
 
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [26/08 - _Features_]:https://
@@ -78,6 +81,9 @@
 
 [Sprint Planning 3]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-3
 [Sprint Results 3]:https://
+
+[Sprint Planning 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-4
+[Sprint Results 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-4
 
 [GRASPs]:https://
 [GoFs]:https://
