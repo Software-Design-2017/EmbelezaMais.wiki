@@ -15,7 +15,7 @@
 | História Planejada       | Status | 
 |------------|--------|
 | US02 - Editar Cliente | Incompleta |
-| US03 - Excluir Cliente | Completa |
+| US03 - Excluir Cliente | Incompleta |
 | US06 - Editar Estabelecimento | Incompleta |
 | US07 - Excluir Estabelecimento | Completa |
 | US10 - Criar serviço | Completa |
