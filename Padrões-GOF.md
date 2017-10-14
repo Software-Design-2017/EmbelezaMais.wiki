@@ -13,6 +13,17 @@
 <p align="justify">.</p>
 
 
+### Decorator
+**Quem implementou:** Equipe de desenvolvimento e Django
+	
+<p align="justify">Ao utilizarmos as Class-based generic views importada do próprio framework Django,o padrão estrutural <i>Decorator</i> já vem implementado em alguns pontos. Entretanto foi necessário a equipe de desenvolvimento construir alguns decoradores, pois era necessário decorar instâncias de classes com alguns pontos específicos que o Django não oferece suporte nativo, por isso foi necessário sobreescrever e criar alguns métodos no arquivo <i>decorator.py</i> do app de user.+++</p>
+
+**Onde foi encontrado:**
+
+<p align="justify">A utilização no projeto ocorreu na calsse decorators.py onde foi necessário criar alguns métodos de verificação para verificar o tipo de usuário. Na classe decorators.py também foi necessário criar o decorator de login de usuário, pois na aplicação os usuários foram sobreescritos da classe User e o decorator padrão verifica apenas se o User está logado e no nosso contexto era necessário saber se o usuário que está logado é uma Companhia ou um Cliete.</p>
+
+
+
 ## Comportamentais
 ### Template method
 **Quem implementou:** Django
