@@ -2,7 +2,16 @@
 
 ## Criacionais
 
-## Estrturais
+## Estruturais
+### Composite
+
+**Quem implementou:** Equipe de desenvolvimento
+
+<p align="justify"> A equipe de desenvolvimento utilizou do <i>composite</i> para definir algumas models. Como o <i>framwork</i> Django tem sua implementação de <i>models</i>, mapeando-as para tabelas relacionais no banco de dados, não foi possível utilizar o purismo do <i>composite</i>. Além disso, existem alguns métodos padrões já implementados pelas <i>models</i> no Django, como o save, o updade e o delete, é possível sobrescrevê-las em alguns casos isso foi necessário, mas no <i>composite</i> não se fez necessário.</p>
+
+**Onde foi encontrado:**
+<p align="justify">.</p>
+
 
 ## Comportamentais
 ### Template method
