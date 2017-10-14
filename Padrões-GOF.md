@@ -8,8 +8,17 @@
 ### Template method
 **Quem implementou:** Django
 	
-<p align="justify">Ao utilizarmos as Class-based generic views importada do próprio framework Django,o padrão estrutural _Templete Method_ foi aplicado. Entretanto em Python/Django o padrão não é aplicado em sua essência purista, pois permite sobreescrita do método que realiza a função do template.</p>
+<p align="justify">Ao utilizarmos as Class-based generic views importada do próprio framework Django,o padrão estrutural <i>Templete</i> preciso ser implementado. Entretanto em Python/Django o padrão não é aplicado em sua essência purista, pois permite sobreescrita do método que realiza a função do template.</p>
 
 **Onde foi encontrado:**
 
 <p align="justify">A utilização no projeto da Class-based generic views ocorreu nas models onde foi necessário a criar, editar e listar objetos. Na classe models de serviço é possível verificar a implementação deste método. O método responsável por definir a ordem na qual os outros métodos da classe devem ser chamados é o método as_view() que é chamando no arquivo <i>urls.py.</i></p>
+
+### Strategy
+**Quem implementou:** Equipe de desenvolvimento
+	
+<p align="justify">Ao utilizarmos as Class-based generic views importada do próprio framework Django,o padrão estrutural <i>Strategy</i> foi aplicado. Entretanto não foi aplicado em sua essência purista, pois não ouve a herança para implementar novos métodos. Isso aconteceu porque ao utilizarmos a UpdateView das classes genéricas não é necessário criar uma herança para sobreescrever os métodos para implementá-los de uma forma diferente. A classe UpdateView permite que apenas setando nas variáveis definir qual model e qual formulário será renderizado para ser editado, utilizando isso a equipe de desenvolvimento criou uma adaptação do <i>Strategy</i>.</p>
+
+**Onde foi encontrado:**
+
+<p align="justify">A utilização no projeto da ocorreu nas service.views onde foi necessário em tempo de execução definir qual serviço seria editado. Como ServiceMakeUp, ServiceNail, ServiceHair, ServiceBeard herdam de Service. Quando é realizado uma requisição de edição de um serviço é passado como parâmetro uma instância de algum dos filhos de Service e é necessário realizar a verificação a qual classe pertence esse service. Com a definição de qual classe filha pertence a instância é possível renderizar a página de edição, pois cada filho tem seus atributos particulares. </i></p>
