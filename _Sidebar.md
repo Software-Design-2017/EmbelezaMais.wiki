@@ -86,4 +86,4 @@
 [Sprint Results 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-4
 
 [GRASPs]:https://
-[GoFs]:https://
+[GoFs]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Padr%C3%B5es-GOF
