@@ -10,7 +10,7 @@
 <p align="justify"> A equipe de desenvolvimento utilizou do <i>composite</i> para definir algumas models. Como o <i>framwork</i> Django tem sua implementação de <i>models</i>, mapeando-as para tabelas relacionais no banco de dados, não foi possível utilizar o purismo do <i>composite</i>. Além disso, existem alguns métodos padrões já implementados pelas <i>models</i> no Django, como o save, o updade e o delete, é possível sobrescrevê-las em alguns casos isso foi necessário, mas no <i>composite</i> não se fez necessário.</p>
 
 **Onde foi encontrado:**
-<p align="justify">.</p>
+<p align="justify">Foi necessário utilizar o <i>composite</i> duas vezes no desenvolvimento da aplicação. A primeira está relacionada as <i>models</i> de Serviços. Observou-se a necessidade de um hierarquia de serviços onde um desses detém uma coleção de outros serviços. Dessa forma foram criadas as <i>models</i> ServiceMakeUp, ServiceNail, ServiceHair e ServiceBeard, além das citadas anteriormente existe um serviço <i>Combo</i> onde este contém uma coleção dos outros serviços. Portanto, a partir desse contexto foi usado o <i>composite</i>.</p>
 
 
 ### Decorator
@@ -20,7 +20,7 @@
 
 **Onde foi encontrado:**
 
-<p align="justify">A utilização no projeto ocorreu na calsse decorators.py onde foi necessário criar alguns métodos de verificação para verificar o tipo de usuário. Na classe decorators.py também foi necessário criar o decorator de login de usuário, pois na aplicação os usuários foram sobreescritos da classe User e o decorator padrão verifica apenas se o User está logado e no nosso contexto era necessário saber se o usuário que está logado é uma Companhia ou um Cliete.</p>
+<p align="justify">A utilização no projeto ocorreu no arquivo decorators.py onde foi necessário criar alguns métodos de verificação para verificar o tipo de usuário. Na classe decorators.py também foi necessário criar o decorator de login de usuário, pois na aplicação os usuários foram sobreescritos da classe User e o decorator padrão verifica apenas se o User está logado e no nosso contexto era necessário saber se o usuário que está logado é uma Companhia ou um Cliete.</p>
 
 
 
