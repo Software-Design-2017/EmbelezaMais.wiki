@@ -59,5 +59,5 @@
 
 ## 7. Controlador
 
-<p align="justify">Assim como dito no item <a href="#7-indire%C3%A7%C3%A3o">7. Indireção</a>
+<p align="justify">Assim como dito no item <a href="#6-indire%C3%A7%C3%A3o">6. Indireção</a>
  a camada <i>view</i> que implementa as classes <i>views</i> age como uma controladora e estas implementam o padrão controlador.</p>
