@@ -60,4 +60,5 @@
 <p align="justify">A utilização no projeto da ocorreu nas service.views onde foi necessário em tempo de execução definir qual serviço seria editado. Como ServiceMakeUp, ServiceNail, ServiceHair, ServiceBeard herdam de Service. Quando é realizado uma requisição de edição de um serviço é passado como parâmetro uma instância de algum dos filhos de Service e é necessário realizar a verificação a qual classe pertence esse service. Com a definição de qual classe filha pertence a instância é possível renderizar a página de edição, pois cada filho tem seus atributos particulares. </i></p>
 
 # Referências
-`Django Design Patterns and Best Practices. Edtion 2015. ISBN 978-1-78398-664-4`
+` - Django Design Patterns and Best Practices. Edtion 2015. ISBN 978-1-78398-664-4`<br>
+` - Padrões de Projetos - Soluções Reutilizáveis - Gamma Erich`
