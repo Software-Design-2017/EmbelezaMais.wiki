@@ -43,3 +43,14 @@ Algumas histórias não foram entregues pelo fato de que no período da _sprint_
 A dificuldade de encontrar horário em comum com a dupla de pareamento também foi fundamental para que algumas histórias não fossem entregues.
 
 A não entrega das tarefas pode dificultar o desenvolvimento das tarefas a seguir, uma vez que as histórias priorizadas para essa _sprint_ são base para o restante do _software_. As histórias que não foram concluídas serão replanejadas para as próximas _sprints_.
+
+Alguns riscos que ocorreram foram: 
+* Dificuldade com a linguagem por um dos membros da equipe.
+* Atraso na entrega de algumas tarefas.
+* Escopo muito grande.
+
+Respostas aos riscos:
+* Ajuda aos membros com dificuldade.
+* Tentar diminuir a complexidade das histórias de usuário.
+* Os membros serem mais proativos.
+* Limitar o escopo.
