@@ -12,16 +12,16 @@
 
 ---
 
-##2. Criador
+## 2. Criador
 
-##3. Especialista da Informação
+## 3. Especialista da Informação
 
-##4. Alta coesão
+## 4. Alta coesão
 
-##5. Baixo Acoplamento
+## 5. Baixo Acoplamento
 
-##6. Polimorfismo
+## 6. Polimorfismo
 
-##7. Indireção
+## 7. Indireção
 
 ##8. Invenção Pura
