@@ -24,7 +24,7 @@
 
 <p align="justify"> Polimorfismo é o princípio do qual as subclasses de uma hierarquia são capazes de invocar métodos com mesma assinatura mas com comportamentos diferentes. Atribuir responsabilidades as classes usando o polimorfismo é indicado quando o comportamento varia de acordo com as classes.</p>
 
-<p align="justify"> Esse padrão foi utilizado em várias partes do projeto, como na hierarquia de usuários, serviços, pesquisas, formulários, etc. Algumas já são implementadas pelo próprio <i>framework</i> como a hierarquia das <i>models</i>, <i>forms</i> e das classes <i>generic</i> onde pode-se sobrescrever apenas o que é necessário, como validações dos campos, formas de receber requisições e tratá-las, etc. Para fins práticos não serão explicitadas todos os lugares onde este padrão foi usado.</p>
+<p align="justify"> Esse padrão foi utilizado em várias partes do projeto, como na hierarquia de usuários, serviços, pesquisas, formulários, login, etc. Algumas já são implementadas pelo próprio <i>framework</i> como a hierarquia das <i>models</i>, <i>forms</i> e das classes <i>generic</i> onde pode-se sobrescrever apenas o que é necessário, como validações dos campos, formas de receber requisições e tratá-las, etc. Para fins práticos não serão explicitadas todos os lugares onde este padrão foi usado.</p>
 
 * **Exemplo**: Pesquisa
 <p align="justify"> A classe <i>Search</i> determina o método <i>get_type_search</i> onde é analisado qual a pesquisa será analisada. As classes <i>SearchLocation</i>, <i>SearchParking</i>, <i>SearchTargetGenre</i> e <i>SearchMany</i> implementam esse método de forma específica para o seu contexto, dessa forma que o polimorfismo é utilizado.</p>
