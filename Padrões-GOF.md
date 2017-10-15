@@ -1,4 +1,15 @@
 # Padrões GOF
+## Introdução
+Padrões de projeto relacionados a Engenharia de Software são boas soluções que já foram aplicadas e mostraram ser eficiente. Essas soluções se consolidam por resolverem problemas recorrentes relacionados ao contexto do software, tanto no seu desenvolvimento quanto sua manutenção. O padrão de projeto não é algo concreto que já está pronto e só basta utilizar no código. Padrões são boas párticas que estão formalizadas, ou seja, há um modelo genérico de como resolver determinado problema.
+
+Alguns padrões de projetos bem conhecidos são os GOF(Gang of Four). Esses padrões receberam este nome porque o livro que documentou eles a primeira vez possuíam quatro autores. Exitem 23 padrões GOF, estes 23 padrões são divididos em três subcategorias. As categorias são: criacional, estrutural e comportamental.
+
+**Criacional:** Os padrões criacionais estão voltados criação de objetos. Esse padrão visa abstrair o processo de criação de objetos, ou seja, sua instanciação. 
+
+**Estrutural:** Os padrões estruturais são voltados para como as classes e objetos são estruturado. Ele trata das associações entre objetos, identificando a melhor forma de realizar o relacionamento entre as entidades e de combinar estes elementos.
+
+**Comportamental:** Os padrões comportamentais auxiliam sobre como responsabilidades são delegadas as entidades, definindo como cada entidades deve se comportar. Estes padrões facilitam a comunicação entre os objetos, distribuindo as responsabilidades e definindo a comunicação interna.
+
 
 ## Criacionais
 ### Factory Method
