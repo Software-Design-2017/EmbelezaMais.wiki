@@ -13,6 +13,9 @@
 ---
 
 ## 2. Criador
+<p align="justify"> O padrão criador faz a atribuição a uma classe a responsabilidade de criação de objetos de outra classe.</p>
+
+<p align="justify"> O padrão do criador foi utilizado na criação de objetos usuário em um momento específico, ou seja, a classe <i>UserManager</i> é responsável por cria o objeto do tipo <i>User</i> ou suas filhas, <i>Company</i> ou <i>Client</i>, através do registro na camada de persistência e retorno deste objeto, caso o cadastro tenha sido feito de forma correta.</p>
 
 ## 3. Especialista da Informação
 
