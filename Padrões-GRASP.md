@@ -17,7 +17,7 @@
 ## 2. Criador
 <p align="justify"> O padrão criador faz a atribuição a uma classe a responsabilidade de criação de objetos de outra classe.</p>
 
-<p align="justify"> O padrão do criador foi utilizado na criação de objetos usuário em um momento específico, ou seja, a classe <i>UserManager</i> é responsável por cria o objeto do tipo <i>User</i> ou suas filhas, <i>Company</i> ou <i>Client</i>, através do registro na camada de persistência e retorno deste objeto, caso o cadastro tenha sido feito de forma correta.</p>
+<p align="justify"> O padrão do criador foi utilizado na criação de objetos usuário em um momento específico, ou seja, a classe <i>UserManager</i> é responsável por criar o objeto do tipo <i>User</i> ou suas filhas, <i>Company</i> ou <i>Client</i>, através do registro na camada de persistência e retorno deste objeto, caso o cadastro tenha sido feito de forma correta.</p>
 
 ## 3. Especialista da Informação
 
@@ -41,5 +41,9 @@
 ## 7. Indireção
 
 <p align="justify">Criação de classes auxiliares, que façam o contato entre duas outras classes. Com o intuito de melhorar a coesão e abaixar o acoplamento.</p>
+
+<p align="justify">O padrão de indireção auxilia o baixo acoplamento entre dois elementos, atribuindo a um objeto intermediário a responsabilidade de ser o mediador entre eles. Um exemplo clássico de indireção é a introdução do componente controlador para mediação entre dados (camada <i>model</i>) e sua representação (camada <i>view</i>) no padrão MVC.</p>
+
+<p align="justify">No <i>Django</i> temos o MTV <i>(Model-Template-View)</i> a camada <i>view</i> age como uma camada <i>controller</i>. E essas controladoras implementam o padrão da indireção.</p>
 
 ## 8. Invenção Pura
