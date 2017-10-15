@@ -1,6 +1,15 @@
 # Padrões GOF
 
 ## Criacionais
+### Factory Method
+
+**Quem implementou:** Equipe de desenvolvimento e Django
+
+<p align="justify">Certamente a criação de usuário na maioria das aplicações é um gargalo. Portanto o <i>django</i> implementa uma forma de controle da criação destes, dessa forma, existe um módulo responsável por essa criação. O django também implementa a criação de usuários padrão, no entanto, para a criação da aplicação, no contexto da aplicação não seria o suficiente, dessa forma este foi sobrescrito da mesma forma do gerenciador de criação de contas.</p>
+
+**Onde foi encontrado:**
+
+<p align="justify">A utilização desse padrão no <i>Software</i> se deu pelo fato do gargalo da criação de objetos do tipo usuário. A utilização do padrão não está de forma purista, outra singularidade é a forma de como é implementada, as <i>models</i> contém um objeto do tipo <i>ManagerUser</i> que seria o <i>concrete method</i>, as classes <i>Client e Company</i> representam o <i>concrete product</i> e a classe <i>User</i> representa o <i>product</i>.</p>
 
 ## Estruturais
 ### Composite
