@@ -52,4 +52,4 @@
 
 ## 8. Controlador
 
-Assim como dito na item (#7-indire%C3%A7%C3%A3o)[7. Indireção] a camada <i>view</i> que implementa as classes <i>views</i> age como uma controladora e estas implementam o padrão controlador.
+Assim como dito na item (7. Indireção)[#7-indire%C3%A7%C3%A3o] a camada <i>view</i> que implementa as classes <i>views</i> age como uma controladora e estas implementam o padrão controlador.
