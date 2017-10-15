@@ -42,6 +42,8 @@
 
 <p align="justify">Criação de classes auxiliares, que façam o contato entre duas outras classes. Com o intuito de melhorar a coesão e abaixar o acoplamento.</p>
 
+<p align="justify">Craig Larman cita em seu livro “Utilizando UML e padrões” que o objetivo do padrão indireção é “atribuir responsabilidade a um objeto intermediário para ser o mediador entre outros componentes ou serviços, para que eles não sejam diretamente acoplados." O intermediário cria uma indireção entre os outros componentes.</p>
+
 <p align="justify">O padrão de indireção auxilia o baixo acoplamento entre dois elementos, atribuindo a um objeto intermediário a responsabilidade de ser o mediador entre eles. Um exemplo clássico de indireção é a introdução do componente controlador para mediação entre dados (camada <i>model</i>) e sua representação (camada <i>view</i>) no padrão MVC.</p>
 
 <p align="justify">No <i>Django</i> temos o MTV <i>(Model-Template-View)</i> a camada <i>view</i> age como uma camada <i>controller</i>. E essas controladoras implementam o padrão GRASP indireção. Logo as classes <i>ClientProfile, CompanyAction, LoginView, LoginCompanyView, LoginClientView</i> e <i>LogoutView</i> da camada <i>view</i> do <i>app user</i> aplicam o padrão de indireção. Existem outras aplicações similares nos oustros <i>apps</i> do sistema.</p>
