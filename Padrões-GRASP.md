@@ -21,7 +21,11 @@
 
 ## 4. Alta coesão
 
+<p align="justify">Trata-se do conceito onde uma classe deve fazer apenas o que é faz sentido para ela.</p>
+
 ## 5. Baixo Acoplamento
+
+<p align="justify">Uma classe deve depender o mínimo possível de outras classes.</p>
 
 ## 6. Polimorfismo
 
@@ -33,5 +37,7 @@
 <p align="justify"> A classe <i>Search</i> determina o método <i>get_type_search</i> onde é analisado qual a pesquisa será analisada. As classes <i>SearchLocation</i>, <i>SearchParking</i>, <i>SearchTargetGenre</i> e <i>SearchMany</i> implementam esse método de forma específica para o seu contexto, dessa forma que o polimorfismo é utilizado.</p>
 
 ## 7. Indireção
+
+<p align="justify">Criação de classes auxiliares, que façam o contato entre duas outras classes. Com o intuito de melhorar a coesão e abaixar o acoplamento.</p>
 
 ## 8. Invenção Pura
