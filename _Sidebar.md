@@ -85,5 +85,5 @@
 [Sprint Planning 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Planejamento-da-Sprint-4
 [Sprint Results 4]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Resultados-da-Sprint-4
 
-[GRASPs]:https://
+[GRASPs]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Padr%C3%B5es-GRASP
 [GoFs]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Padr%C3%B5es-GOF
