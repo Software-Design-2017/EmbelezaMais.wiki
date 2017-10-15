@@ -24,6 +24,16 @@
 ## 4. Alta coesão
 
 <p align="justify">Trata-se do conceito onde uma classe deve fazer apenas o que é faz sentido para ela.</p>
+<p align="justify">A alta coesão no projeto foi garantida através da grande modularização em suas classes, garantindo assim que cada classe tem a responsabilidade única de comunicar os dados da sua entidade referente da aplicação para o banco de dados e vice-versa. Como por exemplo, na camada <i>view</i> do <i>app user</i> são criadas as classes: </p>
+
+* <i>ClientProfile:</i> Que cuida exclusivamente das atividades de edição e visão do <i>profile</i> do cliente.
+* <i>CompanyAction: </i> Que cuida exclusivamente das atividades do CRUD da companhia.
+* <i>LoginView: </i> Que cria uma classe que será herdada pelos <i>logins</i> da companhia e do cliente.
+* <i>LoginClientView: </i> Que cuida do <i>login</i> do cliente.
+* <i>LoginCompanyView: </i> Que cuida do <i>login</i> da compania.
+* <i>LogoutView: </i> Que cuida exclusivamente do <i>logout</i> do usuário.
+
+<p align="justify">Assim como nos exemplos citados acima, seguiu-se o padrão de criar classes com responsabilidades únicas durante todo o desenvolvimento do sistema.</p>
 
 ## 5. Baixo Acoplamento
 
