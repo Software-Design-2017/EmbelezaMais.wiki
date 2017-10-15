@@ -63,10 +63,10 @@
 
 **Quem implementou:** Equipe de Desenvolvimento e API Google Maps
 
-<p align="justfy"> Foi necessário o uso da <i>API Google Maps</i> para determinar o local do estabelecimento ou onde o usuário deseja pesquisar. Foi uma forma encontrada para facilitar a implementação da localização. O observer é feito através de <i>listeners</i> verificando mudanças no mapa ou na pesquisa por algum local específico.</p>
+<p align="justify"> Foi necessário o uso da <i>API Google Maps</i> para determinar o local do estabelecimento ou onde o usuário deseja pesquisar. Foi uma forma encontrada para facilitar a implementação da localização. O observer é feito através de <i>listeners</i> verificando mudanças no mapa ou na pesquisa por algum local específico.</p>
 
 **Onde foi encontrado:**
-<p align="justfy">O <i>observer</i> foi implementado em <i>Java Script</i>, sendo que muitas das funções já estavam implementadas na própria API, cabendo à equipe de desenvolvimento apenas adaptar ao contexto da aplicação. Um <i>listener</i> foi introduzido para definir a marcação da localização no mapa e estes dados (latitude e longitude) são redirecionados para campos de latitude e longitude do formulário.</p>
+<p align="justify">O <i>observer</i> foi implementado em <i>Java Script</i>, sendo que muitas das funções já estavam implementadas na própria API, cabendo à equipe de desenvolvimento apenas adaptar ao contexto da aplicação. Um <i>listener</i> foi introduzido para definir a marcação da localização no mapa e estes dados (latitude e longitude) são redirecionados para campos de latitude e longitude do formulário.</p>
 
 
 # Referências
