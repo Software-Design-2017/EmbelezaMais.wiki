@@ -27,7 +27,9 @@
 
 ## 5. Baixo Acoplamento
 
-<p align="justify">Uma classe deve depender o mínimo possível de outras classes.</p>
+<p align="justify">O conceito de baixo acoplamento nos diz que uma classe deve depender o mínimo possível de outras classes.</p>
+<p align="justify"></p>
+<p align="justify"></p>
 
 ## 6. Polimorfismo
 
@@ -48,4 +50,6 @@
 
 <p align="justify">No <i>Django</i> temos o MTV <i>(Model-Template-View)</i> a camada <i>view</i> age como uma camada <i>controller</i>. E essas controladoras implementam o padrão GRASP indireção. Logo as classes <i>ClientProfile, CompanyAction, LoginView, LoginCompanyView, LoginClientView</i> e <i>LogoutView</i> da camada <i>view</i> do <i>app user</i> aplicam o padrão de indireção. Existem outras aplicações similares nos oustros <i>apps</i> do sistema.</p>
 
-## 8. Invenção Pura
+## 8. Controlador
+
+<p align="justify">Assim como dito na item [7. Indireção]() a camada <i>view</i> que implementa as classes <i>views</i> age como uma controladora e estas implementam o padrão controlador.</p>
