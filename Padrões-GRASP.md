@@ -24,7 +24,7 @@
 
 <p align="justify"> Polimorfismo é o princípio do qual as subclasses de uma hierarquia são capazes de invocar métodos com mesma assinatura mas com comportamentos diferentes. Atribuir responsabilidades as classes usando o polimorfismo é indicado quando o comportamento varia de acordo com as classes.</p>
 
-<p align="justify"> Esse padrão foi utilizado em várias partes do projeto, como na hierarquia de usuários, serviços, pesquisa, formulários, etc. Algumas já são implementadas pelo próprio <i>framework</i> como a hierarquia das <i>models</i>, <i>forms</i> e das classes <i>generic</i> onde pode-se sobrescrever apenas o que é necessário, como validações de formulários, formas de receber requisições e tratá-las, etc.</p>
+<p align="justify"> Esse padrão foi utilizado em várias partes do projeto, como na hierarquia de usuários, serviços, pesquisas, formulários, etc. Algumas já são implementadas pelo próprio <i>framework</i> como a hierarquia das <i>models</i>, <i>forms</i> e das classes <i>generic</i> onde pode-se sobrescrever apenas o que é necessário, como validações dos campos, formas de receber requisições e tratá-las, etc.</p>
 
 ## 7. Indireção
 
