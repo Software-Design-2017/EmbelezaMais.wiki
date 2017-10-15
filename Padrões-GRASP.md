@@ -28,8 +28,7 @@
 ## 5. Baixo Acoplamento
 
 <p align="justify">O conceito de baixo acoplamento nos diz que uma classe deve depender o mínimo possível de outras classes.</p>
-<p align="justify"></p>
-<p align="justify"></p>
+<p align="justify">Durante o desenvolvimento de um sistema, ao se utilizar a arquitetura MVC é conseguido tirar o acoplamento entra as camadas de modelo e de interface com o usuário, criando as classes controladoras que fazem uma interface entre essas duas camadas. Logo é possível enxergar o padrão GRASP de baixo acoplamento nas classes <i>views</i> que no <i>Django</i> fazem o papel de <i>controller</i> entre as camadas <i>template</i> e <i>model</i>.</p>
 
 ## 6. Polimorfismo
 
