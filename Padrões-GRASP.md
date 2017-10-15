@@ -44,6 +44,6 @@
 
 <p align="justify">O padrão de indireção auxilia o baixo acoplamento entre dois elementos, atribuindo a um objeto intermediário a responsabilidade de ser o mediador entre eles. Um exemplo clássico de indireção é a introdução do componente controlador para mediação entre dados (camada <i>model</i>) e sua representação (camada <i>view</i>) no padrão MVC.</p>
 
-<p align="justify">No <i>Django</i> temos o MTV <i>(Model-Template-View)</i> a camada <i>view</i> age como uma camada <i>controller</i>. E essas controladoras implementam o padrão da indireção.</p>
+<p align="justify">No <i>Django</i> temos o MTV <i>(Model-Template-View)</i> a camada <i>view</i> age como uma camada <i>controller</i>. E essas controladoras implementam o padrão GRASP indireção. Logo as classes <i>ClientProfile, CompanyAction, LoginView, LoginCompanyView, LoginClientView</i> e <i>LogoutView</i> da camada <i>view</i> do <i>app user</i> aplicam o padrão de indireção. Existem outras aplicações similares nos oustros <i>apps</i> do sistema.</p>
 
 ## 8. Invenção Pura
