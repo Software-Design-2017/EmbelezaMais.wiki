@@ -12,16 +12,23 @@
 **Onde foi encontrado:**
 <p align="justify">Foi necessário utilizar o <i>composite</i> duas vezes no desenvolvimento da aplicação. A primeira está relacionada as <i>models</i> de Serviços. Observou-se a necessidade de um hierarquia de serviços onde um desses detém uma coleção de outros serviços. Dessa forma foram criadas as <i>models</i> ServiceMakeUp, ServiceNail, ServiceHair e ServiceBeard, além das citadas anteriormente existe um serviço <i>Combo</i> onde este contém uma coleção dos outros serviços. Portanto, a partir desse contexto foi usado o <i>composite</i>.</p>
 
-
 ### Decorator
 **Quem implementou:** Equipe de desenvolvimento e Django
 	
-<p align="justify">Ao utilizarmos as Class-based generic views importada do próprio framework Django,o padrão estrutural <i>Decorator</i> já vem implementado em alguns pontos. Entretanto foi necessário a equipe de desenvolvimento construir alguns decoradores, pois era necessário decorar instâncias de classes com alguns pontos específicos que o Django não oferece suporte nativo, por isso foi necessário sobreescrever e criar alguns métodos no arquivo <i>decorator.py</i> do app de user.</p>
+<p align="justify">Ao utilizarmos as <i>Class-based generic views</i> importada do próprio <i>framework Django</i>,o padrão estrutural <i>Decorator</i> já vem implementado em alguns pontos. Entretanto foi necessário a equipe de desenvolvimento construir alguns decoradores, pois era necessário decorar instâncias de classes com alguns pontos específicos que o <i>Django</i> não oferece suporte nativo, por isso foi necessário sobreescrever e criar alguns métodos no arquivo <i>decorator.py</i> do app de user.</p>
 
 **Onde foi encontrado:**
 
-<p align="justify">A utilização no projeto ocorreu no arquivo decorators.py onde foi necessário criar alguns métodos de verificação para verificar o tipo de usuário. Na classe decorators.py também foi necessário criar o decorator de login de usuário, pois na aplicação os usuários foram sobreescritos da classe User e o decorator padrão verifica apenas se o User está logado e no nosso contexto era necessário saber se o usuário que está logado é uma Companhia ou um Cliete.</p>
+<p align="justify">A utilização no projeto ocorreu no arquivo decorators.py onde foi necessário criar alguns métodos de verificação para verificar o tipo de usuário. Na classe decorators.py também foi necessário criar o decorator de login de usuário, pois na aplicação os usuários foram sobreescritos da classe User e o decorator padrão verifica apenas se o <i>User</i> está logado e no nosso contexto era necessário saber se o usuário que está logado é uma Companhia ou um Cliete.</p>
 
+### Facade
+**Quem implementou:** Django
+	
+<p align="justify">Ao utilizarmos da estrutura do próprio <i>framework Django</i>,o padrão estrutural <i>Facade</i> já vem implementado. O <i>framwork</i> cria um arquivo chamado <i>urls.py</i> que fica responsável por gerenciar todo o controle de rota entre os arquivos criados no projeto, ou seja, é a fachada criada para o gerenciamento de rotas.</p>
+
+**Onde foi encontrado:**
+
+<p align="justify">A utilização no projeto ocorreu nos arquivos <i>urls.py</i>. Cada <i>app</i> possui seu arquivo responsável por gerenciar as rotas e o projeto possui um arquivo mais externo <i>urls.py</i>  que fica responsável por realizar a interligação das diferentes fachadas de cada app.</p>
 
 
 ## Comportamentais
@@ -42,3 +49,6 @@
 **Onde foi encontrado:**
 
 <p align="justify">A utilização no projeto da ocorreu nas service.views onde foi necessário em tempo de execução definir qual serviço seria editado. Como ServiceMakeUp, ServiceNail, ServiceHair, ServiceBeard herdam de Service. Quando é realizado uma requisição de edição de um serviço é passado como parâmetro uma instância de algum dos filhos de Service e é necessário realizar a verificação a qual classe pertence esse service. Com a definição de qual classe filha pertence a instância é possível renderizar a página de edição, pois cada filho tem seus atributos particulares. </i></p>
+
+# Referências
+`Django Design Patterns and Best Practices. Edtion 2015. ISBN 978-1-78398-664-4`
