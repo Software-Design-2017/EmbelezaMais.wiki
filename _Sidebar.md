@@ -7,6 +7,7 @@
  * [:page_facing_up: Abordagem][Abordagem]
  * [:page_facing_up: Modelagem do Processo][Modelagem do Processo]
  * [:calendar: Cronograma][Cronograma]
+     * [:calendar: Cronograma das Sprints][Cronograma das Sprints]
  * [:page_with_curl: Folha de Estilo][Folha de Estilo]
 
 ## **:computer: Requisitos**
@@ -60,7 +61,8 @@
 [Rich Picture]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Rich-Picture
 [Brainstorming]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Brainstorming
 [Protótipo de Baixa Fidelidade]:https://
-[Cronograma]:https://drive.google.com/file/d/0By7BMdj23ftcUXc1Z3ljLVhFX2c/view?usp=sharing
+[Cronograma]:https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftcQU14M2xKZzJFWm8#
+[Cronograma das Sprints]:https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftceUV5aVYzSV94OVU#
 [Requisitos de Qualidade]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Requisitos-de-Qualidade
 [NFR]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/NFR
 [Folha de Estilo]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Folha-de-Estilo
