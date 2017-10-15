@@ -10,6 +10,8 @@
 
 <p align="justify">Os princípios e o raciocínio utilizado para atribuir responsabilidades (fazer e conhecer) de objetos podem ser descritos de modo metódico, explicável e repetível. Esses princípios são os <b>Padrões Grasp</b>.</p>
 
+<p align="justify">Durante o desenvolvimento dos padrões GoF são necessários a utilização de vários dos padrões GRASP.</p>
+
 ---
 
 ## 2. Criador
