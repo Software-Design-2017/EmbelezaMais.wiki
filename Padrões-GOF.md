@@ -59,6 +59,16 @@
 
 <p align="justify">A utilização no projeto da ocorreu nas service.views onde foi necessário em tempo de execução definir qual serviço seria editado. Como ServiceMakeUp, ServiceNail, ServiceHair, ServiceBeard herdam de Service. Quando é realizado uma requisição de edição de um serviço é passado como parâmetro uma instância de algum dos filhos de Service e é necessário realizar a verificação a qual classe pertence esse service. Com a definição de qual classe filha pertence a instância é possível renderizar a página de edição, pois cada filho tem seus atributos particulares. </i></p>
 
+### Observer
+
+**Quem implementou:** Equipe de Desenvolvimento e API Google Maps
+
+<p align="justfy"> Foi necessário o uso da <i>API Google Maps</i> para determinar o local do estabelecimento ou onde o usuário deseja pesquisar. Foi uma forma encontrada para facilitar a implementação da localização. O observer é feito através de <i>listeners</i> verificando mudanças no mapa ou na pesquisa por algum local específico.</p>
+
+**Onde foi encontrado:**
+<p align="justfy">O <i>observer</i> foi implementado em <i>Java Script</i>, sendo que muitas das funções já estavam implementadas na própria API, cabendo à equipe de desenvolvimento apenas adaptar ao contexto da aplicação. Um <i>listener</i> foi introduzido para definir a marcação da localização no mapa e estes dados (latitude e longitude) são redirecionados para campos de latitude e longitude do formulário.</p>
+
+
 # Referências
 ` - Django Design Patterns and Best Practices. Edtion 2015. ISBN 978-1-78398-664-4`<br>
 ` - Padrões de Projetos - Soluções Reutilizáveis - Gamma Erich`
