@@ -15,6 +15,7 @@
     * [:clipboard: Quadro 5W1H][Quadro 5W1H]
     * [:clipboard: Rich Picture][Rich Picture]
     * [:clipboard: _Brainstorming_][Brainstorming]
+    * [:clipboard: _IStar_][IStar]
  * [:bookmark_tabs: Planilha de _Features_][Planilha de _Features_]
  * [:bookmark_tabs: Planilha de Histórias][Planilha de Histórias de Usuário]
  * [:bookmark_tabs: Requisitos de Qualidade][Requisitos de Qualidade]
@@ -60,6 +61,7 @@
 [Quadro 5W1H]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/5W1H
 [Rich Picture]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Rich-Picture
 [Brainstorming]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Brainstorming
+[IStar]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/IStar
 [Protótipo de Baixa Fidelidade]:https://
 [Cronograma]:https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftcQU14M2xKZzJFWm8#
 [Cronograma das Sprints]:https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0By7BMdj23ftceUV5aVYzSV94OVU#
