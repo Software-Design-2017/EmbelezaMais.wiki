@@ -59,8 +59,10 @@
 
   ### **4.1. Diagrama de Classes**
 
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Models.png)
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Views.png)
+
+
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/classmodel.png)
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/Sprint1/classview.png)
 
 
 # **5. Referências**
