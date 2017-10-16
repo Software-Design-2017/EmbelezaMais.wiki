@@ -53,8 +53,6 @@
 
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/diagrama_de_pacotes.png)
 
-  ### **3.1. Diagrama de Sequências**
-
 # **4. Visão de Implementação**
 
   ### **4.1. Diagrama de Classes**
@@ -65,6 +63,3 @@
 [Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesmodel.png)
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesview.png)
 [Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesview.png)
-
-
-# **5. Referências**
