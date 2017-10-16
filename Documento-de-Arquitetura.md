@@ -62,7 +62,9 @@
 
 
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesmodel.png)
+[Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesmodel.png)
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesview.png)
+[Imagem](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/classesview.png)
 
 
 # **5. Referências**
