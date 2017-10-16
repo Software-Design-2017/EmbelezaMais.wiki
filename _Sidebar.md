@@ -50,8 +50,8 @@
  * [:pushpin: Resultados][Sprint Results 4]
 
 ## **:tv: Apresentações**
-[Apresentação 1]:(https://drive.google.com/open?id=1vDbWI5WJICm0Au31SUevU8H6mm76ZrrBeWP6-vqJ-UA)
-[Apresentação 4]:(https://drive.google.com/open?id=1BJJ-AhHlReeaXnsE3rmN27ltKq90BLrQAU70ppGLL0k)
+[Apresentação 1](https://drive.google.com/open?id=1vDbWI5WJICm0Au31SUevU8H6mm76ZrrBeWP6-vqJ-UA)
+[Apresentação 4](https://drive.google.com/open?id=1BJJ-AhHlReeaXnsE3rmN27ltKq90BLrQAU70ppGLL0k)
 
 [16/08 - Inicial]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Reuni%C3%A3o-Inicial
 [26/08 - _Features_]:https://
