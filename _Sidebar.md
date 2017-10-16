@@ -45,7 +45,7 @@
  * [:pencil2: Planejamento][Sprint Planning 3]
  * [:pushpin: Resultados][Sprint Results 3]
 
-### **:up: _Sprint 4_**
+### **:white_check_mark: _Sprint 4_**
  * [:pencil2: Planejamento][Sprint Planning 4]
  * [:pushpin: Resultados][Sprint Results 4]
 
