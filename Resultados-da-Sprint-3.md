@@ -25,7 +25,7 @@
 | US09 - Visualizar página do estabelecimento(visão do cliente) | Completa |
 | US04 - Visualizar perfil do cliente | Completa |
 | US14 - Visualizar serviços (visão cliente) | Completa |
-| US22 - Filtrar estabelecimento por localização | Completa |
+| US22 - Filtrar estabelecimento por localização | Incompleta |
 | TS04 - Integrar as páginas da aplicação | Completa |
 | US23 - Criar promoção | Completa |
 | US24 - Editar promoção | Completa |
@@ -47,5 +47,3 @@
 # 5. Análise do _Scrum Master_
 
 Nessa _Sprint_, é possível perceber que as histórias que ficaram como dividas das _Sprints_ passadas foram entregues, além da maioria das histórias que foram planejadas. Pelo fato dos membros estarem sobrecarregados com outras disciplinas, e ainda a prova de disciplina de Desenho de _Software_, a duração da _Sprint_ teve que ser estendida. Contudo, a equipe conseguiu entregar a maioria das histórias que foram planejadas, aumentando assim a produtividade da equipe.  
-
-...
