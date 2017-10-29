@@ -2,6 +2,8 @@
 
  * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
 
+---
+
 <h1 align="center">:scissors: Entrega 1: Embeleza+</h1>
 
 ## **:paperclip: Artefatos**
