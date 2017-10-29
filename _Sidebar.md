@@ -1,8 +1,8 @@
-<h1 align="center">:electric_plug: Framework+</h1>
+<h1 align="center">:electric_plug: Entrega 2: Framework+</h1>
 
+ * [:page_facing_up: Documento de Visão][Documento de Visão Framework]
 
-
-<h1 align="center">:scissors: Embeleza+</h1>
+<h1 align="center">:scissors: Entrega 1: Embeleza+</h1>
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Termo de abertura][Termo Abertura]
@@ -100,3 +100,5 @@
 
 [GRASPs]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Padr%C3%B5es-GRASP
 [GoFs]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Padr%C3%B5es-GOF
+
+[Documento de Visão Framework]:https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o-Framework
