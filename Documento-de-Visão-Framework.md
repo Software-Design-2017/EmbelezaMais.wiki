@@ -7,6 +7,8 @@
 | 29/10/2017 | 3.0 | Envolvidos | João Paulo |
 | 29/10/2017 | 4.0 | Visão Geral do Produto(5.1) | João Paulo |
 | 29/10/2017 | 5.0 | Descrição do Usuário | Igor Gabriel e João Paulo |
+| 29/10/2017 | 6.0 | Recursos do Produto | Ronyell Henrique |
+
 
 # Índice
 [1. Introdução](#1-introdução)  
