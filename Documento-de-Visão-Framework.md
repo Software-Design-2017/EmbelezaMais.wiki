@@ -114,7 +114,6 @@
   ### **5.2. Recursos do produto**
 
 * <p align = "justify"> <b>Filtrar pesquisa: </b> Este recurso possibilita que a aplicação cliente estenda do <i>framework</i> o recurso de pesquisa e possa adicionar uma base, onde todas as pesquisas serão feitas com  o suporte desta. </p>
-* <p align = "justify"> <b>Gerenciamento de serviços: </b>  Para que a pesquisa e o agendamento sejam feitos é necessário a criação de serviços que possam ser agendados ou buscados é necessário uma base para isso. Dessa forma com o suporte de criação de uma base para a criação de serviços será provida.
-</p>
+* <p align = "justify"> <b>Gerenciamento de serviços: </b>  Para que a pesquisa e o agendamento sejam feitos é necessário a criação de serviços que possam ser agendados ou buscados é necessário uma base para isso. Dessa forma com o suporte de criação de uma base para a criação de serviços será provida.</p>
 * <p align = "justify"> <b>Gerenciar agendamento: </b>Possibilita que o sistema cliente possa usufruir do recurso de agendamento conforme desejar, tendo como base a implementação de agendamento por horário livre do serviço ou de um recurso. </p>
 * <p align = "justify"> <b>Gerenciar recursos: </b> Permite ao sistema que utiliza o framework o gerenciamento de horários dos recursos responsáveis por serviços específicos, podendo ser recursos materiais ou humanos.</p>
