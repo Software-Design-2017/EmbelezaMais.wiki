@@ -4,9 +4,9 @@
 | --- | --- | --- | --- |
 | 29/10/2017 | 1.0 | Introdução | João Paulo |
 | 29/10/2017 | 2.0 | Posicionamento | João Paulo |
-| 29/10/2017 | 3.0 | Descrição do Usuário (3.1) | João Paulo |
-| 29/10/2017 | 4.0 | Envolvidos | João Paulo |
-| 29/10/2017 | 5.0 | Visão Geral do Produto(5.1) | João Paulo |
+| 29/10/2017 | 3.0 | Envolvidos | João Paulo |
+| 29/10/2017 | 4.0 | Visão Geral do Produto(5.1) | João Paulo |
+| 29/10/2017 | 5.0 | Descrição do Usuário | Igor Gabriel e João Paulo |
 
 # Índice
 [1. Introdução](#1-introdução)  
@@ -73,18 +73,18 @@
 
 | **Nome** | **Descrição** | **Responsabilidades** |
 | --- | --- | --- |
-| Desenvolvedor | EPessoa interessada em utilizar o framework em sua aplicação para melhorar a produtividade| Utilizar o framework em sua aplicação |
+| Desenvolvedor | Pessoa interessada em utilizar o _framework_ em sua aplicação para melhorar a produtividade| Utilizar o _framework_ em sua aplicação |
 
 
   ### **3.2. Principais necessidades do usuário**
 
 | **Necessidade** | **Problema** | **Solução Proposta** | **Solução Atual** |
 | --- | --- | --- | --- |
-| |  | |
+| O desenvolvedor tem a necessidade de usufruir funcionalidades de agendamento e gerenciamento, que já foram realizadas, anteriormente, afim de evitar o retrabalho e desperdício de tempo. | O retrabalho no desenvolvimento de funcionalidades comuns a várias aplicações. |  Um _framework_ de gerenciamento e agendamento que possibilite ao desenvolvedor inseri-lo à sua aplicação de forma rápida e simples. | Sempre que o  desenvolvedor necessite criar uma aplicação que envolva a gerência e agendamento de serviços, ele  deve desenvolver essas funcionalidades. |
 
   ### **3.3. Ambiente do usuário**
 
-<p align = "justify">O framework será utilizado em aplicações Django.</p>
+<p align = "justify">O <i>framework</i> será utilizado em aplicações Django.</p>
 
 
 # **4. Envolvidos**
@@ -111,5 +111,7 @@
 
   ### **5.2. Recursos do produto**
 
-* <p align = "justify"> * </p>
-* <p align = "justify"> * </p>
+* <p align = "justify"> <b>Filtrar pesquisa: </b> </p>
+* <p align = "justify"> <b>Gerenciamento de serviços: </b> </p>
+* <p align = "justify"> <b>Gerenciar agendamento: </b> </p>
+* <p align = "justify"> <b>Gerenciar recursos: </b> </p>
