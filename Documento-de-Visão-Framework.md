@@ -4,7 +4,9 @@
 | --- | --- | --- | --- |
 | 29/10/2017 | 1.0 | Introdução | João Paulo |
 | 29/10/2017 | 2.0 | Posicionamento | João Paulo |
-
+| 29/10/2017 | 3.0 | Descrição do Usuário (3.1) | João Paulo |
+| 29/10/2017 | 4.0 | Envolvidos | João Paulo |
+| 29/10/2017 | 5.0 | Visão Geral do Produto(5.1) | João Paulo |
 
 # Índice
 [1. Introdução](#1-introdução)  
