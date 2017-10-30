@@ -13,10 +13,10 @@
 
 ### Decorator
 
-<p align="justify"></p>
+<p align="justify">O padrão de projeto <i>Decorator</i> é um padrão que visa a personalização ou a adição de funcionalidades em tempo de execução, dessa maneira, ele permite adicionar comportamentos a diferentes objetos em tempo de execução. O <i>decorator</i> será utilizado para busca de serviços que serão feitas pelo cliente.</p>
 
 **Onde foi encontrado:**
-<p align="justify">O <i>Decorator</i> foi encontrado no <i>framework</i> como ponto de extensão necessário, onde o caso base é acoplado da melhor forma para o cliente, por exemplo a pesquisa base poderia ser o nome do produto, os <i>decorators</i> são anexados ao <i>SearchDecorator</i> para anexar funcionalidades em tempo de execução, como anexação de uma pesquisa baseada no tamanho.No <i>framework</i> esse padrão representa pontos de extensão(<i>hotspot</i>) para a adição de pesquisas personalizadas.</p>
+<p align="justify">O <i>Decorator</i> foi encontrado no <i>framework</i> como ponto de extensão necessário, onde o caso base é acoplado da melhor forma para o cliente, por exemplo a pesquisa base poderia ser o nome do produto, os <i>decorators</i> são anexados ao <i>SearchDecorator</i> para anexar funcionalidades em tempo de execução, como anexação de uma pesquisa baseada no tamanho.No <i>framework</i> esse padrão representa pontos de extensão (<i>hotspot</i>) para a adição de pesquisas personalizadas.</p>
 
 ### Strategy
 
@@ -25,7 +25,7 @@
 > <p align="justify">Frameworks caixa-preta são baseados em componentes de software. A extensão da arquitetura é feita a partir de interfaces definidas para componentes. Os recursos existentes são reutilizados e estendidos por meio de: definição de um componente adequado a uma interface específica e integração de componentes em um framework que utiliza padrões de projeto como o Strategy (Gamma 94).</p>
 
 **Onde foi encontrado:**
-<p align="justify">O <i>Strategy</i> foi identificado na parte <i>core</i> do projeto, onde as implementações das estratégias de escalonamento dos serviços providos por um determinado fornecedor podem ser feitas de forma geral, não especificando o tempo alocado por um determinado recurso, ou de forma específica, utilizando um determinado recurso e escalonando a reserva em um tempo específico.</p>
+<p align="justify">O <i>Strategy</i> foi identificado na parte <i>core</i> do projeto (<i>frozen spot</i>), onde as implementações das estratégias de escalonamento dos serviços providos por um determinado fornecedor podem ser feitas de forma geral, não especificando o tempo alocado por um determinado recurso, ou de forma específica, utilizando um determinado recurso e escalonando a reserva em um tempo específico.</p>
 
 ### Composite
 
