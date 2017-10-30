@@ -10,6 +10,7 @@
 | 29/10/2017 | 6.0 | Recursos do Produto | Ronyell Henrique |
 | 29/10/2017 | 7.0 | Justificativa | Thiago Nogueira |
 | 29/10/2017 | 8.0 | Níveis de Reutilização | Thiago Nogueira |
+| 29/10/2017 | 8.0 | Core | Marcelo Augusto |
 
 # Índice
 [1. Introdução](#1-introdução)    
@@ -61,16 +62,20 @@
 
   ### **3.2. Frozen Spots**
 
-<p align = "justify">Já os frozen spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles.Estes permanecem físicos no framework, e também são conhecidos como core.</p>
+<p align = "justify">Já os frozen spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles.Estes permanecem físicos no <i>framework</i>, e também são conhecidos como core.</p>
 
-<p align = "justify">Os frozen spots identificados em nosso framework podem ser visualizados no diagrama de classes.Os mesmos estão representados na cor azul.</p>
+<p align = "justify">Os frozen spots identificados em nosso <i>framework</i> podem ser visualizados no diagrama de classes. Os mesmos estão representados na cor azul.</p>
 
 
 # **4. Core**
 
 ![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/core.png)
 
-<p align = "justify"></p>
+<p align = "justify">Logo acima podemos ver um exemplo de <i>framework</i> caixa preta, sendo ele um <i>framework</i> que provê reutilização através de serviços.</p>
+
+<p align = "justify">Esse <i>framework</i> permite permite uma variabilidade nas aplicações através de uma combinação, conforme demanda, para os serviços necessários.</p>
+
+<p align = "justify">Ele pode ser implementado utilizando o padrão de projeto <i>Strategy</i>, onde as estratégias já estão prontas, bastando consumi-las da forma como estão. Essa parte se faz necessária no nosso <i>framework</i> principalmente no agendamento de serviços.</p>
 
 # **5. Níveis de Reutilização**
 
