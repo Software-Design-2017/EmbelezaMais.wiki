@@ -11,14 +11,14 @@
 
 
 # Índice
-[1. Introdução](#1-introdução)  
-[2. Tipo do Framework](#2-tipo-do-framework)  
-&nbsp;&nbsp;[2.1. Justificativa](#21-justificativa)  
-[3. Spots](#3-spots)  
-&nbsp;&nbsp;[3.1. Hot Spots](#31-hot-spots)  
-&nbsp;&nbsp;[3.2. Frozen Spots](#32-frozen-spots) 
-[4. Core](#4-core)  
-[5. Níveis de Reutilização](#5-níveis-de-reutilização)  
+[1. Introdução](#1-introdução)    
+[2. Tipo do Framework](#2-tipo-do-framework)    
+&nbsp;&nbsp;[2.1. Justificativa](#21-justificativa)   
+[3. Spots](#3-spots)   
+&nbsp;&nbsp;[3.1. Hot Spots](#31-hot-spots)   
+&nbsp;&nbsp;[3.2. Frozen Spots](#32-frozen-spots)   
+[4. Core](#4-core)   
+[5. Níveis de Reutilização](#5-níveis-de-reutilização)     
 
 # **1. Introdução**
 
