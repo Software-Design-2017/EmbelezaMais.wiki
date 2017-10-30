@@ -1,0 +1,69 @@
+**Histórico de Revisão**
+
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 29/10/2017 | 1.0 | Introdução | João Paulo |
+| 29/10/2017 | 2.0 | Posicionamento | João Paulo |
+| 29/10/2017 | 3.0 | Envolvidos | João Paulo |
+| 29/10/2017 | 4.0 | Visão Geral do Produto(5.1) | João Paulo |
+| 29/10/2017 | 5.0 | Descrição do Usuário | Igor Gabriel e João Paulo |
+| 29/10/2017 | 6.0 | Recursos do Produto | Ronyell Henrique |
+
+
+# Índice
+[1. Introdução](#1-introdução)  
+[2. Tipo do Framework](#2-tipo-do-framework)  
+&nbsp;&nbsp;[2.1. Justificativa](#21-justificativa)  
+[3. Spots](#3-spots)  
+&nbsp;&nbsp;[3.1. Hot Spots](#31-hot-spots)  
+&nbsp;&nbsp;[3.2. Frozen Spots](#32-frozen-spots) 
+[4. Core](#4-core)  
+[5. Níveis de Reutilização](#5-níveis-de-reutilização)  
+
+# **1. Introdução**
+
+<p align = "justify">Para esta fase do projeto iremos desenvolver um framework de gerenciamento e agendamentos de serviços.</p>
+<p align = "justify">Consideramos a realização do mesmo interessante pois esta funcionalidade está presente em diversas aplicações como por exemplo, em aplicações de clínicas de saúde. Além disso, essa funcionalidade está presente em nosso projeto da primeira fase da disciplina, o que demonstra a sua utilidade em diversas aplicações.</p>
+<p align = "justify">Como será realizada a sua construção e as principais características arquiteturais do mesmo será representada nos tópicos a seguir.</p>
+
+# **2. Tipo do Framework**
+
+<p align = "justify">Foi definido, pelos integrantes, que framework desenvolvido será do tipo Caixa Cinza, que é um híbrido entre o tipo caixa branca e o caixa preta.</p>
+
+<p align = "justify">O framework caixa branca possui sua reutilização provida por pontos flexíveis, normalmente, usando o conceito de herança e alguns padrões de projeto específicos. Este tipo de framework possui sua orientação a hot spots.</p>
+
+<p align = "justify">Os recursos existentes em um framework caixa-branca são reutilizados e estendidos a partir de: herança de classes do framework e sobrecarga (overriding) de métodos "hook" pré-definidos. Métodos "hook" são definidos em interfaces ou classes abstratas e devem necessariamente ser implementados por uma aplicação. Os padrões de projeto (design patterns) utilizados são o Command, o Observer e o Template Method [Gamma 94].</p>
+
+<p align = "justify">Já um framework de caixa preta tem sua reutilização provida por composição, sendo menos flexível. Estes são baseados em componentes de software. A extensão da arquitetura é feita a partir de interfaces definidas para componentes. Os recursos existentes são reutilizados e estendidos por meio de: definição de um componente adequado a uma interface específica e integração de componentes em um framework que utiliza padrões de projeto como o Strategy [Gamma 94]. Normalmente a utilização do mesmo é provida por composição.</p>
+
+<p align = "justify">Logo, o framework de caixa cinza é um misto entre os dois. Tendo sua reutilização provida por meio de hot spots e de composições.</p>
+
+  ### **2.1. Justificativa**
+
+<p align = "justify">A equipe optou por realizar um framework do tipo caixa cinza por permitir uma flexibilidade em seu uso mantendo uma certa rigidez que é necessária em algumas partes do framework.</p>
+
+<p align = "justify">Considerando os possíveis locais de sua utilização, torna-se necessária a capacidade de adaptação para a realidade da aplicação que está sendo desenvolvida.Pois por exemplo, o agendamento de um determinado serviço médico ocorre de maneira diferente de um agendamento de um serviço de beleza.Mas mesmo assim algumas coisas não mudam no agendamento, tendo funções iguais, o que torna necessário que haja a rigidez.
+</p>
+
+# **3. Spots**
+
+  ### **3.1. Hot Spots**
+
+<p align = "justify">Os hot spots representam as partes do framework que são específicas dos sistemas individuais,sendo projetadas para serem genéricas e cabendo as aplicações que utilizam o framework adaptá-las às necessidades da aplicação.</p>
+
+<p align = "justify">Os hot spots identificados em nosso framework podem ser visualizados no diagrama de classes.Os mesmos estão representados na cor vermelha.</p>
+
+  ### **3.2. Frozen Spots**
+
+<p align = "justify">Já os frozen spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles.Estes permanecem físicos no framework, e também são conhecidos como core.</p>
+
+<p align = "justify">Os frozen spots identificados em nosso framework podem ser visualizados no diagrama de classes.Os mesmos estão representados na cor azul.</p>
+
+
+# **4. Core**
+
+<p align = "justify"></p>
+
+# **5. Níveis de Reutilização**
+
+<p align = "justify"></p>
