@@ -8,6 +8,7 @@
 | 29/10/2017 | 4.0 | Visão Geral do Produto(5.1) | João Paulo |
 | 29/10/2017 | 5.0 | Descrição do Usuário | Igor Gabriel e João Paulo |
 | 29/10/2017 | 6.0 | Recursos do Produto | Ronyell Henrique |
+| 29/10/2017 | 7.0 | Justificativa | Thiago Nogueira |
 
 
 # Índice
@@ -41,6 +42,11 @@
   ### **2.1. Justificativa**
 
 <p align = "justify">A equipe optou por realizar um framework do tipo caixa cinza por permitir uma flexibilidade em seu uso mantendo uma certa rigidez que é necessária em algumas partes do framework.</p>
+
+<p align = "justify">A equipe se reuniu e fez um levantamento de aplicativos mais utilizados, tanto em plataformas mobile, quanto em plataformas web e notou que muitos deles possuíam uma característica em comum, possuíam serviços relacionados a busca e agendamento. Os sistemas que foram identificados que possuíam as essas características foram o <i>Uber</i>, <i>Airbnb</i> e Trivago. Vendo um potencial mercado que utilizaria o <i>framework</i> para busca e agendamento o grupo decidiu realizar o segundo trabalho nesta área.</p>
+
+<p align = "justify"> Um outro aspecto que auxiliou na escolha do tema para o <i>framework</i> foi a experiência dos membros da equipe com as matérias da faculdade. Nos diversos projetos que foram realizados ou estão sendo realizados nas demais matérias foi levantado que em sua maioria teriam a funcionalidade de busca e agendamento.
+ Alguns projetos como o Coda Mais, Embeleza Mais, Merenda Mais e Receituário Médico seriam beneficiados caso houvesse um <i>framework</i> para implementar está funcionalidade.</p>
 
 <p align = "justify">Considerando os possíveis locais de sua utilização, torna-se necessária a capacidade de adaptação para a realidade da aplicação que está sendo desenvolvida.Pois por exemplo, o agendamento de um determinado serviço médico ocorre de maneira diferente de um agendamento de um serviço de beleza.Mas mesmo assim algumas coisas não mudam no agendamento, tendo funções iguais, o que torna necessário que haja a rigidez.
 </p>
