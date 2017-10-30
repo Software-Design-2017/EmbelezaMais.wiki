@@ -56,13 +56,13 @@
 
   ### **3.1. Hot Spots**
 
-<p align = "justify">Os hot spots representam as partes do framework que são específicas dos sistemas individuais,sendo projetadas para serem genéricas e cabendo as aplicações que utilizam o framework adaptá-las às necessidades da aplicação.</p>
+<p align = "justify">Os hot spots representam as partes do framework que são específicas dos sistemas individuais, sendo projetadas para serem genéricas e cabendo as aplicações que utilizam o framework adaptá-las às necessidades da aplicação.</p>
 
 <p align = "justify">Os hot spots identificados em nosso framework podem ser visualizados no diagrama de classes.Os mesmos estão representados na cor vermelha.</p>
 
   ### **3.2. Frozen Spots**
 
-<p align = "justify">Já os frozen spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles.Estes permanecem físicos no <i>framework</i>, e também são conhecidos como core.</p>
+<p align = "justify">Já os frozen spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles. Estes permanecem físicos no <i>framework</i>, e também são conhecidos como core.</p>
 
 <p align = "justify">Os frozen spots identificados em nosso <i>framework</i> podem ser visualizados no diagrama de classes. Os mesmos estão representados na cor azul.</p>
 
@@ -76,6 +76,8 @@
 <p align = "justify">Esse <i>framework</i> permite permite uma variabilidade nas aplicações através de uma combinação, conforme demanda, para os serviços necessários.</p>
 
 <p align = "justify">Ele pode ser implementado utilizando o padrão de projeto <i>Strategy</i>, onde as estratégias já estão prontas, bastando consumi-las da forma como estão. Essa parte se faz necessária no nosso <i>framework</i> principalmente no agendamento de serviços onde já se existe um <i>Strategy</i> aplicado.</p>
+
+<p align = "justify">O Strategy foi identificado na parte core do projeto (frozen spot), onde as implementações das estratégias de escalonamento dos serviços providos por um determinado fornecedor podem ser feitas de forma geral, não especificando o tempo alocado por um determinado recurso, ou de forma específica, utilizando um determinado recurso e escalonando a reserva em um tempo específico.</i>
 
 # **5. Níveis de Reutilização**
 
