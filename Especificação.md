@@ -9,7 +9,7 @@
 | 29/10/2017 | 5.0 | Descrição do Usuário | Igor Gabriel e João Paulo |
 | 29/10/2017 | 6.0 | Recursos do Produto | Ronyell Henrique |
 | 29/10/2017 | 7.0 | Justificativa | Thiago Nogueira |
-
+| 29/10/2017 | 8.0 | Níveis de Reutilização | Thiago Nogueira |
 
 # Índice
 [1. Introdução](#1-introdução)    
@@ -72,4 +72,13 @@
 
 # **5. Níveis de Reutilização**
 
-<p align = "justify"></p>
+ * <p align = "justify">Linhas ou famílias de produto</p>
+   <p align = "justify">A linha de produtos está relacionada a uma solução em comum para resolver um problema de aplicações com um domínio diferente, permitindo a customização para os casos específicos.Esse caso se encaixa perfeitamente no que foi proposto pela equipe.</p>
+
+ * <p align = "justify">Componentes</p>
+   <p align = "justify">Os componentes são utilizados na aplicação por trazerem uma maior modularização.Permitindo a existência de módulos com foco em preocupações mais específicas.</p>
+
+ * <p align = "justify">Serviços</p>
+   <p align = "justify">A comunicação interna é realizada por meio de requisições a todo o momento, utilizando-se da ideia de serviços.</p>
+
+
