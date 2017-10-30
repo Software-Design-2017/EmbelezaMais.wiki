@@ -68,6 +68,8 @@
 
 # **4. Core**
 
+![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/core.png)
+
 <p align = "justify"></p>
 
 # **5. Níveis de Reutilização**
