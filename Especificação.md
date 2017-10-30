@@ -75,7 +75,7 @@
 
 <p align = "justify">Esse <i>framework</i> permite permite uma variabilidade nas aplicações através de uma combinação, conforme demanda, para os serviços necessários.</p>
 
-<p align = "justify">Ele pode ser implementado utilizando o padrão de projeto <i>Strategy</i>, onde as estratégias já estão prontas, bastando consumi-las da forma como estão. Essa parte se faz necessária no nosso <i>framework</i> principalmente no agendamento de serviços.</p>
+<p align = "justify">Ele pode ser implementado utilizando o padrão de projeto <i>Strategy</i>, onde as estratégias já estão prontas, bastando consumi-las da forma como estão. Essa parte se faz necessária no nosso <i>framework</i> principalmente no agendamento de serviços onde já se existe um <i>Strategy</i> aplicado.</p>
 
 # **5. Níveis de Reutilização**
 
