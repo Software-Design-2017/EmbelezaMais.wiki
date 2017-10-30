@@ -7,7 +7,7 @@
 | 29/10/2017 | 3.0 | Padrões de Projeto | Ronyell Henrique |
 
 ## Diagrama de Classes 
-[Imgur](https://i.imgur.com/jessYgd.jpg)
+[ImageLink](https://i.imgur.com/jessYgd.jpg)
 
 ## Padrões de Projeto
 
