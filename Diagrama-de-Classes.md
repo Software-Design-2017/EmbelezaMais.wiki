@@ -7,7 +7,7 @@
 | 29/10/2017 | 3.0 | Padrões de Projeto | Ronyell Henrique |
 
 ## Diagrama de Classes 
-![](https://raw.githubusercontent.com/wiki/Software-Design-2017/EmbelezaMais/image/framework_diagram.png)
+![](https://imgur.com/a/2bGZX)
 
 ## Padrões de Projeto
 
